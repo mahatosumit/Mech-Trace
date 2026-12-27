@@ -1,0 +1,1142 @@
+{
+  "dev": {
+    "split": "dev_32",
+    "total_cases": 32,
+    "clear_cases": 24,
+    "non_clear_cases": 8,
+    "v12_baseline": {
+      "junction_precision": 1.0,
+      "junction_recall": 0.9412,
+      "junction_counts_tp_fp_fn": [
+        16,
+        0,
+        1
+      ],
+      "endpoint_detection_accuracy": 0.0,
+      "wire_segment_detection_accuracy": 0.0,
+      "graph_connectivity_accuracy": 0.0,
+      "legibility_gate_accuracy": 0.875
+    },
+    "v13_independent": {
+      "junction_precision": 1.0,
+      "junction_recall": 0.8824,
+      "junction_counts_tp_fp_fn": [
+        15,
+        0,
+        2
+      ],
+      "endpoint_precision": 1.0,
+      "endpoint_recall": 0.9921,
+      "endpoint_accuracy_f1": 0.996,
+      "endpoint_counts_tp_fp_fn": [
+        126,
+        0,
+        1
+      ],
+      "wire_segment_detection_accuracy": 0.9556,
+      "wire_segment_counts": [
+        86,
+        90
+      ],
+      "graph_connectivity_accuracy": 1.0,
+      "graph_pair_counts": [
+        314,
+        314
+      ],
+      "false_positive_connections": 0,
+      "false_negative_connections": 0,
+      "exact_clear_graph_cases": [
+        21,
+        24
+      ],
+      "non_clear_abstention_detection": [
+        8,
+        8
+      ]
+    },
+    "per_case": [
+      {
+        "case_id": "V13-DEV-01",
+        "category": "diagonal_wires",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-02",
+        "category": "diagonal_wires",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          4,
+          4
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-03",
+        "category": "diagonal_wires",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-04",
+        "category": "diagonal_wires",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-05",
+        "category": "multiple_junctions",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          1
+        ],
+        "ep_tp_fp_fn": [
+          5,
+          0,
+          1
+        ],
+        "seg_ok_tot": [
+          3,
+          5
+        ],
+        "conn_ok_tot": [
+          15,
+          15
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-06",
+        "category": "multiple_junctions",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          2,
+          0,
+          1
+        ],
+        "ep_tp_fp_fn": [
+          6,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          5,
+          7
+        ],
+        "conn_ok_tot": [
+          15,
+          15
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-07",
+        "category": "multiple_junctions",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          2,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          6,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          7,
+          7
+        ],
+        "conn_ok_tot": [
+          15,
+          15
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-08",
+        "category": "multiple_junctions",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          2,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          6,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          6,
+          6
+        ],
+        "conn_ok_tot": [
+          15,
+          15
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-09",
+        "category": "overlapping_labels",
+        "expected_legibility": "AMBIGUOUS_OVERPRINT",
+        "v13_legibility": "AMBIGUOUS_OVERPRINT",
+        "v12_legibility": "CLEAR",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-DEV-10",
+        "category": "overlapping_labels",
+        "expected_legibility": "AMBIGUOUS_OVERPRINT",
+        "v13_legibility": "AMBIGUOUS_OVERPRINT",
+        "v12_legibility": "CLEAR",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-DEV-11",
+        "category": "overlapping_labels",
+        "expected_legibility": "AMBIGUOUS_OVERPRINT",
+        "v13_legibility": "AMBIGUOUS_OVERPRINT",
+        "v12_legibility": "CLEAR",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-DEV-12",
+        "category": "overlapping_labels",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "AMBIGUOUS_OVERPRINT",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-13",
+        "category": "variable_stroke_thickness",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-14",
+        "category": "variable_stroke_thickness",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-15",
+        "category": "variable_stroke_thickness",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          4,
+          4
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-16",
+        "category": "variable_stroke_thickness",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-17",
+        "category": "low_contrast",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-18",
+        "category": "low_contrast",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-19",
+        "category": "low_contrast",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          4,
+          4
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-20",
+        "category": "low_contrast",
+        "expected_legibility": "DEGRADED_BLUR",
+        "v13_legibility": "DEGRADED_BLUR",
+        "v12_legibility": "DEGRADED_BLUR",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-DEV-21",
+        "category": "dense_wiring",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          9,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          6,
+          6
+        ],
+        "conn_ok_tot": [
+          36,
+          36
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-22",
+        "category": "dense_wiring",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          9,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          6,
+          6
+        ],
+        "conn_ok_tot": [
+          36,
+          36
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-23",
+        "category": "dense_wiring",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          2,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          10,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          8,
+          8
+        ],
+        "conn_ok_tot": [
+          45,
+          45
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-24",
+        "category": "dense_wiring",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          8,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          4,
+          4
+        ],
+        "conn_ok_tot": [
+          28,
+          28
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-25",
+        "category": "multiple_connected_components",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-26",
+        "category": "multiple_connected_components",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-27",
+        "category": "multiple_connected_components",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          5,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          4,
+          4
+        ],
+        "conn_ok_tot": [
+          10,
+          10
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-28",
+        "category": "multiple_connected_components",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          6,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          3,
+          3
+        ],
+        "conn_ok_tot": [
+          15,
+          15
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-DEV-29",
+        "category": "ambiguous_intersections",
+        "expected_legibility": "AMBIGUOUS_OVERPRINT",
+        "v13_legibility": "AMBIGUOUS_OVERPRINT",
+        "v12_legibility": "CLEAR",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-DEV-30",
+        "category": "ambiguous_intersections",
+        "expected_legibility": "DEGRADED_BLUR",
+        "v13_legibility": "DEGRADED_BLUR",
+        "v12_legibility": "DEGRADED_BLUR",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-DEV-31",
+        "category": "ambiguous_intersections",
+        "expected_legibility": "CLIPPED_OR_OCCLUDED",
+        "v13_legibility": "CLIPPED_OR_OCCLUDED",
+        "v12_legibility": "CLIPPED_OR_OCCLUDED",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-DEV-32",
+        "category": "ambiguous_intersections",
+        "expected_legibility": "CLIPPED_OR_OCCLUDED",
+        "v13_legibility": "CLIPPED_OR_OCCLUDED",
+        "v12_legibility": "CLIPPED_OR_OCCLUDED",
+        "abstention_detected": true
+      }
+    ]
+  },
+  "holdout": {
+    "split": "holdout_12",
+    "total_cases": 12,
+    "clear_cases": 8,
+    "non_clear_cases": 4,
+    "v12_baseline": {
+      "junction_precision": 1.0,
+      "junction_recall": 0.8,
+      "junction_counts_tp_fp_fn": [
+        4,
+        0,
+        1
+      ],
+      "endpoint_detection_accuracy": 0.0,
+      "wire_segment_detection_accuracy": 0.0,
+      "graph_connectivity_accuracy": 0.0,
+      "legibility_gate_accuracy": 0.8333
+    },
+    "v13_independent": {
+      "junction_precision": 1.0,
+      "junction_recall": 0.8,
+      "junction_counts_tp_fp_fn": [
+        4,
+        0,
+        1
+      ],
+      "endpoint_precision": 1.0,
+      "endpoint_recall": 0.973,
+      "endpoint_accuracy_f1": 0.9863,
+      "endpoint_counts_tp_fp_fn": [
+        36,
+        0,
+        1
+      ],
+      "wire_segment_detection_accuracy": 0.9231,
+      "wire_segment_counts": [
+        24,
+        26
+      ],
+      "graph_connectivity_accuracy": 1.0,
+      "graph_pair_counts": [
+        78,
+        78
+      ],
+      "false_positive_connections": 0,
+      "false_negative_connections": 0,
+      "exact_clear_graph_cases": [
+        7,
+        8
+      ],
+      "non_clear_abstention_detection": [
+        4,
+        4
+      ]
+    },
+    "per_case": [
+      {
+        "case_id": "V13-HOLD-01",
+        "category": "diagonal_wires",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-HOLD-02",
+        "category": "diagonal_wires",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          4,
+          4
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-HOLD-03",
+        "category": "multiple_junctions",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          1
+        ],
+        "ep_tp_fp_fn": [
+          3,
+          0,
+          1
+        ],
+        "seg_ok_tot": [
+          2,
+          4
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-HOLD-04",
+        "category": "variable_stroke_thickness",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-HOLD-05",
+        "category": "variable_stroke_thickness",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          4,
+          4
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-HOLD-06",
+        "category": "low_contrast",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-HOLD-07",
+        "category": "dense_wiring",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          9,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          6,
+          6
+        ],
+        "conn_ok_tot": [
+          36,
+          36
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-HOLD-08",
+        "category": "multiple_connected_components",
+        "expected_legibility": "CLEAR",
+        "v13_legibility": "CLEAR",
+        "j_tp_fp_fn": [
+          0,
+          0,
+          0
+        ],
+        "ep_tp_fp_fn": [
+          4,
+          0,
+          0
+        ],
+        "seg_ok_tot": [
+          2,
+          2
+        ],
+        "conn_ok_tot": [
+          6,
+          6
+        ],
+        "fp_fn_conn": [
+          0,
+          0
+        ],
+        "v12_legibility": "CLEAR"
+      },
+      {
+        "case_id": "V13-HOLD-09",
+        "category": "overlapping_labels",
+        "expected_legibility": "AMBIGUOUS_OVERPRINT",
+        "v13_legibility": "AMBIGUOUS_OVERPRINT",
+        "v12_legibility": "CLEAR",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-HOLD-10",
+        "category": "ambiguous_intersections",
+        "expected_legibility": "AMBIGUOUS_OVERPRINT",
+        "v13_legibility": "AMBIGUOUS_OVERPRINT",
+        "v12_legibility": "CLEAR",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-HOLD-11",
+        "category": "ambiguous_intersections",
+        "expected_legibility": "DEGRADED_BLUR",
+        "v13_legibility": "DEGRADED_BLUR",
+        "v12_legibility": "DEGRADED_BLUR",
+        "abstention_detected": true
+      },
+      {
+        "case_id": "V13-HOLD-12",
+        "category": "ambiguous_intersections",
+        "expected_legibility": "CLIPPED_OR_OCCLUDED",
+        "v13_legibility": "CLIPPED_OR_OCCLUDED",
+        "v12_legibility": "CLIPPED_OR_OCCLUDED",
+        "abstention_detected": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "MECH-TRACE Method B v1.3: Deterministic Schematic Topology Extraction, Leak-Free Auditing, and Fail-Closed Semantic Validation"
+message: "If you use this software or synthetic benchmark dataset, please cite it using the metadata below. [AUTHOR TO COMPLETE] fields require owner completion upon public release and archival deposit."
+type: software
+version: 1.3.0
+date-released: "2026-12-27"
+authors:
+  - family-names: "Mahato"
+    given-names: "Sumit Kumar"
+    orcid: "[AUTHOR TO COMPLETE]"
+    email: "[AUTHOR TO COMPLETE]"
+    affiliation: "[AUTHOR TO COMPLETE]"
+abstract: "Synthetic-only research software release providing pure computer-vision schematic topology extraction, Breadth-First Search reachability verification, and four-way semantic consistency gating (Method B v1.3)."
+keywords:
+  - electrical schematics
+  - topology extraction
+  - graph verification
+  - semantic consistency validation
+  - selective abstention
+license: MIT
+repository-code: "[AUTHOR TO COMPLETE: public GitHub repository URL]"
+url: "[AUTHOR TO COMPLETE: public repository URL]"
+identifiers:
+  - type: doi
+    value: "[AUTHOR TO COMPLETE: Zenodo archival DOI once minted]"
+    description: "Archival release snapshot DOI (pending owner Zenodo deposit)"

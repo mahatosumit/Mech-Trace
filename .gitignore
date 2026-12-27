@@ -1,0 +1,50 @@
+# Private AI agent configurations and local instruction files
+.claude/
+.codex/
+.opencode/
+.cursor/
+.windsurf/
+.roo/
+.continue/
+.gemini/
+.agents/
+.agent/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.windsurfrules
+.clinerules
+
+# Secrets, tokens, credentials, and environment files
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credential*
+*openrouter*
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv*/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build artifacts and temporary logs
+build/
+dist/
+*.egg-info/
+*.whl
+*.tar.gz
+*.log
+*.tmp
+
+# OS artifacts
+.DS_Store
+Thumbs.db

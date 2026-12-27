@@ -1,0 +1,26 @@
+MECH-TRACE Method B v1.3.0 — Licensing and Provenance Notice
+
+Copyright (c) 2026 Sumit Kumar Mahato
+
+1. Dual-Licensing Scope:
+   - Software source code, tests, CLI, and example scripts (`src/`, `tests/`,
+     `examples/`, `pyproject.toml`) are licensed under the MIT License
+     (see `LICENSE`).
+   - Documentation, synthetic benchmark datasets, result JSONs/tables, and
+     manuscript/figure assets (`docs/`, `data/synthetic/`, `results/`,
+     `manuscript/`, `README.md`, `CHANGELOG.md`) are licensed under the
+     Creative Commons Attribution 4.0 International License (see `LICENSE-DOCS`).
+
+2. Third-Party Software Dependencies (Installed Separately via PyPI):
+   This package relies on external Python libraries that retain their respective
+   upstream open-source licenses (`numpy` BSD-3-Clause/compatible, `opencv-python`
+   Apache-2.0, `pillow` MIT-CMU; optional `matplotlib` Matplotlib License,
+   `python-docx` MIT, `reportlab` BSD-3-Clause, `pytest` MIT).
+
+3. Synthetic Dataset Provenance:
+   All 44 schematic diagrams in `data/synthetic/` are programmatically rendered
+   synthetic geometric figures produced by `generate_v1_3_dataset.py` using
+   abstract component labels. Related historical pin naming concepts referencing
+   Texas Instruments DRV8833 (SLVSAR1E) are cited strictly as bibliographic
+   documentation references; no proprietary TI artwork, CAD netlists, or real A1
+   project schematics are bundled in this release.

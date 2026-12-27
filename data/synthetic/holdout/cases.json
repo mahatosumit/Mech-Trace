@@ -1,0 +1,113 @@
+{
+  "total_cases": 12,
+  "cases": [
+    {
+      "blind_item_id": "V13-HOLD-01",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.IC1.X1->LD1.Y1",
+      "full_image_url": "V13-HOLD-01_full.png",
+      "crop_image_url": "V13-HOLD-01_crop.png",
+      "full_image_sha256": "6700c60b5c09bd1a5185035d0c10c75b70b2ff5aa313855b2abfedf9e12f4488",
+      "crop_image_sha256": "1c03b0d68a935bc5e0017d1c83c39745a6949b23aaabdc92090bf2cbd6b80a8b"
+    },
+    {
+      "blind_item_id": "V13-HOLD-02",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.IC1.X2->LD1.Y2",
+      "full_image_url": "V13-HOLD-02_full.png",
+      "crop_image_url": "V13-HOLD-02_crop.png",
+      "full_image_sha256": "3d99064d78e268aed62a6913e595161c8b27ebc394a05eee1dd05a05aa0dbca8",
+      "crop_image_sha256": "7d7fa58e667998ce63f07d21744fdfae26a74d603ac36d5f4c6f784c26abf403"
+    },
+    {
+      "blind_item_id": "V13-HOLD-03",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.PWR1.V5->DEV2.VDD",
+      "full_image_url": "V13-HOLD-03_full.png",
+      "crop_image_url": "V13-HOLD-03_crop.png",
+      "full_image_sha256": "f69b1e5f8fa1ee09e44281398672c1dfb4799e9cc80b6694354ce67d36f96bc2",
+      "crop_image_sha256": "47ebe07c1b0845f37f6fc3b97c9f0d0ca11d8f2d10b60d776aabc2b1efe8e610"
+    },
+    {
+      "blind_item_id": "V13-HOLD-04",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.DRV1.HI->MTR1.PB",
+      "full_image_url": "V13-HOLD-04_full.png",
+      "crop_image_url": "V13-HOLD-04_crop.png",
+      "full_image_sha256": "323abced57f6feee0e5467dcd77097320c42aff4d09087c18d065d45c3d4ac14",
+      "crop_image_sha256": "95c3469438038a5adc520991167186bd5ee597f200886ff201f0001976248d63"
+    },
+    {
+      "blind_item_id": "V13-HOLD-05",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.DRV1.HI->MTR1.PA",
+      "full_image_url": "V13-HOLD-05_full.png",
+      "crop_image_url": "V13-HOLD-05_crop.png",
+      "full_image_sha256": "cb2e5bc7d20cc42ad5c711e0663c88eb216651cf64467461f1c858ef5aadbcff",
+      "crop_image_sha256": "3afa0a2427075177663e04b99b73c47b83a7e90be6e7202c86feec265e066ecf"
+    },
+    {
+      "blind_item_id": "V13-HOLD-06",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.U9.S1->M9.R1",
+      "full_image_url": "V13-HOLD-06_full.png",
+      "crop_image_url": "V13-HOLD-06_crop.png",
+      "full_image_sha256": "fb6692d006e33fbd13a2b0c4e671f17784cf7ebb95b5dfd5da4d25f64b37a27c",
+      "crop_image_sha256": "e2377e10df7a987b6b158badf66826bf033952d3b01fa50d19df3145103d19b8"
+    },
+    {
+      "blind_item_id": "V13-HOLD-07",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.BUS_TX.B2->MON.IN",
+      "full_image_url": "V13-HOLD-07_full.png",
+      "crop_image_url": "V13-HOLD-07_crop.png",
+      "full_image_sha256": "4a15cd68756cfe5f3f177f21c84006801a72e7e7ac3b7efe8545d0d693079223",
+      "crop_image_sha256": "a4d412033f53da6db184917d59cde240a5c35ed6d4af6bcf1780e3c4b8f02e29"
+    },
+    {
+      "blind_item_id": "V13-HOLD-08",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.C1.TX->K2.IN",
+      "full_image_url": "V13-HOLD-08_full.png",
+      "crop_image_url": "V13-HOLD-08_crop.png",
+      "full_image_sha256": "5fe85ec21628ceb6326c2f7d5bbbdc5285792a22915235d1ff7168ea9c8ff9b3",
+      "crop_image_sha256": "c58e376b3a6d6e0b484acf07c9e93f50c93b09f8cd1f2fb196c3bf01656a0159"
+    },
+    {
+      "blind_item_id": "V13-HOLD-09",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.DRV.P1->ACT.CH1",
+      "full_image_url": "V13-HOLD-09_full.png",
+      "crop_image_url": "V13-HOLD-09_crop.png",
+      "full_image_sha256": "9900ab821154a6195b1764baeb25f2cde59a03d4e98bafcc8b240c59fd671a1f",
+      "crop_image_sha256": "85828945d9552ebfbca5f635bb4eccc2fde7ad99b5b9c75da5f2850841dccc6a"
+    },
+    {
+      "blind_item_id": "V13-HOLD-10",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.DRV1.HI->MTR1.PA",
+      "full_image_url": "V13-HOLD-10_full.png",
+      "crop_image_url": "V13-HOLD-10_crop.png",
+      "full_image_sha256": "005547545a79db0f7f611b51791bd536f4f4741a246f0764c741fdca8825200c",
+      "crop_image_sha256": "9cdd228c89fcd552c0af077f88bd4a216fd20f7a0b1c55d503ad23153c586000"
+    },
+    {
+      "blind_item_id": "V13-HOLD-11",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.DRV1.HI->MTR1.PA",
+      "full_image_url": "V13-HOLD-11_full.png",
+      "crop_image_url": "V13-HOLD-11_crop.png",
+      "full_image_sha256": "3dab87070b143acd53fbd010a3f9fd1ff57123aa674b481a3523654f51db5145",
+      "crop_image_sha256": "5f5705297ff70a023a3974b1306ba9e5dd40b3942f14c141c78a2de2c9357fae"
+    },
+    {
+      "blind_item_id": "V13-HOLD-12",
+      "review_topic": "Wire Endpoint Routing",
+      "entry_under_review": "conn.DRV1.HI->MTR1.PA",
+      "full_image_url": "V13-HOLD-12_full.png",
+      "crop_image_url": "V13-HOLD-12_crop.png",
+      "full_image_sha256": "512c00dd04835a168dc6e464299a1e5d841970311b188bc5c485b85e6a379711",
+      "crop_image_sha256": "37180f499044af2108047e809ffefedee8c30e6c689e4ae462dab2f258edfd5c"
+    }
+  ]
+}

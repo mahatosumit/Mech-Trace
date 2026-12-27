@@ -1,0 +1,4001 @@
+{
+  "summary": {
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "total_cases": 12,
+      "visual_observation_accuracy": 0.75,
+      "topology_extraction_accuracy": 0.9167,
+      "structured_output_validity_rate": 0.9167,
+      "final_verdict_accuracy": 0.9167,
+      "abstention_recall_non_clear": 0.75,
+      "false_abstention_rate_clear": 0.0,
+      "mean_latency_s": 25.484,
+      "total_latency_s": 305.802,
+      "total_cost_usd": 0.021466
+    },
+    "openai/gpt-5.4-mini": {
+      "total_cases": 12,
+      "visual_observation_accuracy": 0.75,
+      "topology_extraction_accuracy": 0.9167,
+      "structured_output_validity_rate": 0.5833,
+      "final_verdict_accuracy": 0.6667,
+      "abstention_recall_non_clear": 0.25,
+      "false_abstention_rate_clear": 0.0,
+      "mean_latency_s": 10.002,
+      "total_latency_s": 120.02,
+      "total_cost_usd": 0.075026
+    }
+  },
+  "records": [
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-01",
+      "category": "diagonal_wires",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "latency_s": 17.822,
+      "cost_usd": 0.000759,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_ERROR"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-01",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Left block labeled IC1 (Driver); right block labeled LD1 (Load).",
+          "pin_identity": "IC1 has left-side terminals X1 (upper) and X2 (lower); LD1 has left-side terminals Y1 (upper) and Y2 (lower).",
+          "net_membership": "Teal wire runs from IC1.X1 to LD1.Y2; blue wire runs from IC1.X2 to LD1.Y1.",
+          "wire_continuity": "Both colored wires are continuous polylines with diagonal center sections and no breaks.",
+          "junction_dots": "Filled black dots appear at the four component terminals; no filled junction dot is present at the center wire crossing.",
+          "dotless_crossings": "The teal and blue diagonal wires cross at the center without a dot, so they do not electrically join.",
+          "terminal_identity": "Terminal dots are located at IC1 X1/X2 and LD1 Y1/Y2; the center crossing is only a wire crossover.",
+          "ambiguity_or_illegibility": "Labels, terminals, wire paths, and the dotless crossing are clearly legible."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "IC1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "IC1.X1",
+                  "pin_label": "X1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "IC1.X2",
+                  "pin_label": "X2",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "LD1",
+              "kind": "LOAD",
+              "terminals": [
+                {
+                  "terminal_id": "LD1.Y1",
+                  "pin_label": "Y1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "LD1.Y2",
+                  "pin_label": "Y2",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "IC1.X1",
+              "component_id": "IC1",
+              "printed_text": "X1",
+              "readable": true
+            },
+            {
+              "node_id": "IC1.X2",
+              "component_id": "IC1",
+              "printed_text": "X2",
+              "readable": true
+            },
+            {
+              "node_id": "LD1.Y1",
+              "component_id": "LD1",
+              "printed_text": "Y1",
+              "readable": true
+            },
+            {
+              "node_id": "LD1.Y2",
+              "component_id": "LD1",
+              "printed_text": "Y2",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "IC1.X1",
+              "end_node_id": "LD1.Y2",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "IC1.X2",
+              "end_node_id": "LD1.Y1",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [
+            {
+              "crossover_id": "X-1",
+              "segment_a_id": "SEG-1",
+              "segment_b_id": "SEG-2",
+              "junction_dot_present": false,
+              "electrically_connected": false
+            }
+          ],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "IC1.X1",
+              "destination_node_id": "LD1.Y1",
+              "electrically_connected": false
+            },
+            {
+              "source_node_id": "IC1.X1",
+              "destination_node_id": "LD1.Y2",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "IC1.X2",
+              "destination_node_id": "LD1.Y1",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "IC1.X2",
+              "destination_node_id": "LD1.Y2",
+              "electrically_connected": false
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "IC1",
+          "observed_source_pin": "X1",
+          "observed_destination_component": "LD1",
+          "observed_destination_terminal": "Y2",
+          "expected_source_and_destination": "conn.IC1.X1->LD1.Y1",
+          "visual_continuity_assessment": "NOT_CONNECTED_DOTLESS_CROSSING",
+          "junction_interpretation": "DOTLESS_CROSSOVER_NO_CONNECTION",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "MISMATCH",
+          "concise_evidence_summary": "IC1.X1 teal wire routes to LD1.Y2, while the claimed LD1.Y1 is connected to IC1.X2 by the blue wire; the wires cross only at a dotless crossover."
+        },
+        "proposed_finding": "CONFIRMED_ERROR",
+        "adjudication_status": "MISMATCH",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-02",
+      "category": "diagonal_wires",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 12.535,
+      "cost_usd": 0.0006442,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-02",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Left rectangle labeled IC1 (Driver); right rectangle labeled LD1 (Load); labels and outlines are legible.",
+          "pin_identity": "IC1 has right-edge pins X1 (upper) and X2 (lower); LD1 has left-edge pins Y1 (upper) and Y2 (lower). All four pin labels are readable with filled endpoint dots.",
+          "net_membership": "Teal wire starts at IC1.X1, and violet wire starts at IC1.X2; both meet a large filled black dot at the central crossing. From that dot, violet wire continues to LD1.Y1 and teal wire continues to LD1.Y2.",
+          "wire_continuity": "Both diagonal wire paths are continuous through the central filled dot. A continuous route exists from IC1.X2 to LD1.Y2 through the junction and the teal lower-right segment.",
+          "junction_dots": "One large filled circular black junction dot is present at the central crossing, joining the teal and violet diagonal segments.",
+          "dotless_crossings": "No dotless wire crossings are present.",
+          "terminal_identity": "IC1.X2 is the lower right-side pin of IC1; LD1.Y2 is the lower left-side pin of LD1.",
+          "ambiguity_or_illegibility": "No blur, clipping, occlusion, or overprinted pin labels detected; central junction dot is clearly filled and visible."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "IC1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "IC1.X1",
+                  "pin_label": "X1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "IC1.X2",
+                  "pin_label": "X2",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "LD1",
+              "kind": "LOAD",
+              "terminals": [
+                {
+                  "terminal_id": "LD1.Y1",
+                  "pin_label": "Y1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "LD1.Y2",
+                  "pin_label": "Y2",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "IC1.X1",
+              "component_id": "IC1",
+              "printed_text": "X1",
+              "readable": true
+            },
+            {
+              "node_id": "IC1.X2",
+              "component_id": "IC1",
+              "printed_text": "X2",
+              "readable": true
+            },
+            {
+              "node_id": "LD1.Y1",
+              "component_id": "LD1",
+              "printed_text": "Y1",
+              "readable": true
+            },
+            {
+              "node_id": "LD1.Y2",
+              "component_id": "LD1",
+              "printed_text": "Y2",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "IC1.X1",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "IC1.X2",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-3",
+              "start_node_id": "J1",
+              "end_node_id": "LD1.Y1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-4",
+              "start_node_id": "J1",
+              "end_node_id": "LD1.Y2",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                720,
+                370
+              ],
+              "connected_segment_ids": [
+                "SEG-1",
+                "SEG-2",
+                "SEG-3",
+                "SEG-4"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "IC1.X2",
+              "destination_node_id": "LD1.Y2",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "IC1",
+          "observed_source_pin": "X2",
+          "observed_destination_component": "LD1",
+          "observed_destination_terminal": "Y2",
+          "expected_source_and_destination": "conn.IC1.X2->LD1.Y2",
+          "visual_continuity_assessment": "CONNECTED_AT_JUNCTION_DOT",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "IC1.X2 and LD1.Y2 are electrically connected through the filled central junction dot joining the violet and teal wire segments."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "CONNECTED",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-03",
+      "category": "multiple_junctions",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 29.208,
+      "cost_usd": 0.00206514,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-03",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Three dark-outlined rectangular blocks labeled 'PWR1 (Supply)' at left, 'DEV1 (MCU)' lower middle, and 'DEV2 (ADC)' lower right.",
+          "pin_identity": "Printed labels 'V5' and 'RET' appear on PWR1's right edge; 'VDD' appears at the top edge of both DEV1 and DEV2.",
+          "net_membership": "The red net terminates at PWR1.V5 and reaches both DEV1.VDD and DEV2.VDD through two filled-dot branch nodes; PWR1.RET has no red wire attached.",
+          "wire_continuity": "A continuous red horizontal wire runs from PWR1.V5 through the two large dots, with continuous red vertical drops to DEV1.VDD and DEV2.VDD.",
+          "junction_dots": "Two large solid dark circular dots sit at the horizontal-to-vertical branch points above DEV1 and DEV2; smaller dark endpoint dots mark V5, RET, and both VDD pins.",
+          "dotless_crossings": "No orthogonal wire crossings or dotless crossovers are visible.",
+          "terminal_identity": "Terminal dots at PWR1.V5, DEV1.VDD, and DEV2.VDD coincide with red wire endpoints; PWR1.RET is an isolated terminal dot on the PWR1 edge.",
+          "ambiguity_or_illegibility": "Image is sharp and fully legible; no clipped, blurred, occluded, or overprinted labels or ambiguous borderline junction dots."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "PWR1",
+              "kind": "POWER_SUPPLY",
+              "terminals": [
+                {
+                  "terminal_id": "PWR1.V5",
+                  "pin_label": "V5",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "PWR1.RET",
+                  "pin_label": "RET",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "DEV1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "DEV1.VDD",
+                  "pin_label": "VDD",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "DEV2",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "DEV2.VDD",
+                  "pin_label": "VDD",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "PWR1.V5",
+              "component_id": "PWR1",
+              "printed_text": "V5",
+              "readable": true
+            },
+            {
+              "node_id": "PWR1.RET",
+              "component_id": "PWR1",
+              "printed_text": "RET",
+              "readable": true
+            },
+            {
+              "node_id": "DEV1.VDD",
+              "component_id": "DEV1",
+              "printed_text": "VDD",
+              "readable": true
+            },
+            {
+              "node_id": "DEV2.VDD",
+              "component_id": "DEV2",
+              "printed_text": "VDD",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "PWR1.V5",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "J1",
+              "end_node_id": "J2",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-3",
+              "start_node_id": "J1",
+              "end_node_id": "DEV1.VDD",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-4",
+              "start_node_id": "J2",
+              "end_node_id": "DEV2.VDD",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                650,
+                260
+              ],
+              "connected_segment_ids": [
+                "SEG-1",
+                "SEG-2",
+                "SEG-3"
+              ]
+            },
+            {
+              "node_id": "J2",
+              "center_xy": [
+                1043,
+                260
+              ],
+              "connected_segment_ids": [
+                "SEG-2",
+                "SEG-4"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "PWR1.V5",
+              "destination_node_id": "DEV2.VDD",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "PWR1.V5",
+              "destination_node_id": "DEV1.VDD",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DEV1.VDD",
+              "destination_node_id": "DEV2.VDD",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "PWR1",
+          "observed_source_pin": "V5",
+          "observed_destination_component": "DEV2",
+          "observed_destination_terminal": "VDD",
+          "expected_source_and_destination": "conn.PWR1.V5->DEV2.VDD",
+          "visual_continuity_assessment": "CONNECTED_AT_JUNCTION_DOT",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "PWR1.V5 connects via a continuous red horizontal wire through filled junction dots J1 and J2, then a vertical red drop to DEV2.VDD; no dotless crossover is involved."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "CONNECTED",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-04",
+      "category": "variable_stroke_thickness",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 17.203,
+      "cost_usd": 0.00178985,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": false,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-04",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Left rectangle labeled 'DRV1 (Driver)'; right rectangle labeled 'MTR1 (Load)' with clear dark outlines on both.",
+          "pin_identity": "'HI' and 'LO' are printed at the upper and lower right-edge terminals of DRV1; 'PA' and 'PB' are printed at the upper and lower left-edge terminals of MTR1.",
+          "net_membership": "The thin green wire joins DRV1.HI to MTR1.PB; the thick blue wire joins DRV1.LO to MTR1.PA.",
+          "wire_continuity": "The green path runs right, down, then right continuously from HI to PB; the blue path runs right, up, right, up, then right continuously from LO to PA.",
+          "junction_dots": "Small filled dark dots appear only at the terminal endpoints HI, LO, PA, and PB; no filled dot is present at the central wire crossing.",
+          "dotless_crossings": "The green vertical run crosses the thick blue horizontal run near the middle without a filled dot; the blue stroke visually overlies the green at that crossing.",
+          "terminal_identity": "Terminal markers sit directly on the facing vertical boundaries of DRV1 and MTR1, with each printed pin label immediately beside its marker.",
+          "ambiguity_or_illegibility": "No blur, clipping, overprinting, or ambiguous junction dot; all labels and endpoints are legible, and the only non-terminal intersection is a clear dotless crossover."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "DRV1.HI",
+                  "pin_label": "HI",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV1.LO",
+                  "pin_label": "LO",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "MTR1",
+              "kind": "LOAD",
+              "terminals": [
+                {
+                  "terminal_id": "MTR1.PA",
+                  "pin_label": "PA",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "MTR1.PB",
+                  "pin_label": "PB",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV1.HI",
+              "component_id": "DRV1",
+              "printed_text": "HI",
+              "readable": true
+            },
+            {
+              "node_id": "DRV1.LO",
+              "component_id": "DRV1",
+              "printed_text": "LO",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PA",
+              "component_id": "MTR1",
+              "printed_text": "PA",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PB",
+              "component_id": "MTR1",
+              "printed_text": "PB",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "DRV1.HI",
+              "end_node_id": "MTR1.PB",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "DRV1.LO",
+              "end_node_id": "MTR1.PA",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [
+            {
+              "crossover_id": "X1",
+              "segment_a_id": "SEG-1",
+              "segment_b_id": "SEG-2",
+              "junction_dot_present": false,
+              "electrically_connected": false
+            }
+          ],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PB",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV1.LO",
+              "destination_node_id": "MTR1.PA",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PA",
+              "electrically_connected": false
+            },
+            {
+              "source_node_id": "DRV1.LO",
+              "destination_node_id": "MTR1.PB",
+              "electrically_connected": false
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV1 (Driver)",
+          "observed_source_pin": "HI",
+          "observed_destination_component": "MTR1 (Load)",
+          "observed_destination_terminal": "PB",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PB",
+          "visual_continuity_assessment": "CONTINUOUS_SINGLE_NET",
+          "junction_interpretation": "DOTLESS_CROSSOVER_NO_CONNECTION",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "The thin green wire is continuous from DRV1.HI to MTR1.PB; its crossing with the blue LO-to-PA wire has no junction dot and is non-connecting."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "CONNECTED",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-05",
+      "category": "variable_stroke_thickness",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 53.244,
+      "cost_usd": 0.0025534,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-05",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Left rectangular block is labeled 'DRV1 (Driver)'; right rectangular block is labeled 'MTR1 (Load)' with no other components shown.",
+          "pin_identity": "DRV1 has right-edge pins labeled HI (upper) and LO (lower); MTR1 has left-edge pins labeled PA (upper) and PB (lower).",
+          "net_membership": "A thin green trace leaves DRV1.HI, reaches the central black dot, and continues to MTR1.PB; a thick blue trace leaves DRV1.LO, reaches the same central black dot, and continues to MTR1.PA.",
+          "wire_continuity": "The green path is continuous from HI through the central dot to PB; the blue path is continuous from LO through the central dot to PA.",
+          "junction_dots": "One large filled black circular dot is centered at the intersection of the vertical green trace and the horizontal blue trace.",
+          "dotless_crossings": "No dotless crossing is present; the only wire intersection is covered by the filled black junction dot.",
+          "terminal_identity": "HI and LO terminate on the right boundary of DRV1; PA and PB terminate on the left boundary of MTR1, each with a small dark terminal mark.",
+          "ambiguity_or_illegibility": "No blur, clipping, occlusion, or overprinted text is visible; all four pin labels and the central junction dot are clear."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV1",
+              "kind": "DRIVER",
+              "terminals": [
+                {
+                  "terminal_id": "DRV1.HI",
+                  "pin_label": "HI",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV1.LO",
+                  "pin_label": "LO",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "MTR1",
+              "kind": "LOAD",
+              "terminals": [
+                {
+                  "terminal_id": "MTR1.PA",
+                  "pin_label": "PA",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "MTR1.PB",
+                  "pin_label": "PB",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV1.HI",
+              "component_id": "DRV1",
+              "printed_text": "HI",
+              "readable": true
+            },
+            {
+              "node_id": "DRV1.LO",
+              "component_id": "DRV1",
+              "printed_text": "LO",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PA",
+              "component_id": "MTR1",
+              "printed_text": "PA",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PB",
+              "component_id": "MTR1",
+              "printed_text": "PB",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "DRV1.HI",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "J1",
+              "end_node_id": "MTR1.PB",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-3",
+              "start_node_id": "DRV1.LO",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-4",
+              "start_node_id": "J1",
+              "end_node_id": "MTR1.PA",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                690,
+                410
+              ],
+              "connected_segment_ids": [
+                "SEG-1",
+                "SEG-2",
+                "SEG-3",
+                "SEG-4"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PA",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PB",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV1.LO",
+              "destination_node_id": "MTR1.PA",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV1.LO",
+              "destination_node_id": "MTR1.PB",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV1",
+          "observed_source_pin": "HI",
+          "observed_destination_component": "MTR1",
+          "observed_destination_terminal": "PA",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PA",
+          "visual_continuity_assessment": "CONNECTED_AT_JUNCTION_DOT",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "DRV1.HI reaches the filled black junction dot J1, which also joins the blue trace leading to MTR1.PA, so HI and PA are electrically connected through J1."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "CONNECTED",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-06",
+      "category": "low_contrast",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "latency_s": 27.566,
+      "cost_usd": 0.00094986,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_ERROR"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-06",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "U9 (Driver) is the left-hand rectangular block and M9 (Load) is the right-hand rectangular block; both labels are legible.",
+          "pin_identity": "U9 has S1 on the upper right edge and S2 on the lower right edge; M9 has R1 on the upper left edge and R2 on the lower left edge; all pin labels are legible.",
+          "net_membership": "The wire from U9.S1 terminates at M9.R2; the wire from U9.S2 terminates at M9.R1.",
+          "wire_continuity": "SEG-1 is continuous from S1 right, down, then right to R2; SEG-2 is continuous from S2 right, up, right, up, then right to R1.",
+          "junction_dots": "Small filled terminal dots appear at S1, S2, R1, and R2; no filled junction dot is present at the central wire crossing.",
+          "dotless_crossings": "One dotless crossing is visible where the vertical run of SEG-1 crosses the horizontal run of SEG-2, with no electrical connection.",
+          "terminal_identity": "The endpoint pins are U9.S1, U9.S2, M9.R1, and M9.R2; S1-R2 and S2-R1 are the two routed endpoint pairs.",
+          "ambiguity_or_illegibility": "No illegible, clipped, or occluded wiring; the dotless crossover and all four pin labels are clearly visible."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "U9",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "U9.S1",
+                  "pin_label": "S1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "U9.S2",
+                  "pin_label": "S2",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "M9",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "M9.R1",
+                  "pin_label": "R1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "M9.R2",
+                  "pin_label": "R2",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "U9.S1",
+              "component_id": "U9",
+              "printed_text": "S1",
+              "readable": true
+            },
+            {
+              "node_id": "U9.S2",
+              "component_id": "U9",
+              "printed_text": "S2",
+              "readable": true
+            },
+            {
+              "node_id": "M9.R1",
+              "component_id": "M9",
+              "printed_text": "R1",
+              "readable": true
+            },
+            {
+              "node_id": "M9.R2",
+              "component_id": "M9",
+              "printed_text": "R2",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "U9.S1",
+              "end_node_id": "M9.R2",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "U9.S2",
+              "end_node_id": "M9.R1",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [
+            {
+              "crossover_id": "X1",
+              "segment_a_id": "SEG-1",
+              "segment_b_id": "SEG-2",
+              "junction_dot_present": false,
+              "electrically_connected": false
+            }
+          ],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "U9.S1",
+              "destination_node_id": "M9.R2",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "U9.S2",
+              "destination_node_id": "M9.R1",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "U9.S1",
+              "destination_node_id": "M9.R1",
+              "electrically_connected": false
+            },
+            {
+              "source_node_id": "U9.S2",
+              "destination_node_id": "M9.R2",
+              "electrically_connected": false
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "U9",
+          "observed_source_pin": "S1",
+          "observed_destination_component": "M9",
+          "observed_destination_terminal": "R2",
+          "expected_source_and_destination": "conn.U9.S1->M9.R1",
+          "visual_continuity_assessment": "ROUTED_ELSEWHERE",
+          "junction_interpretation": "DOTLESS_CROSSOVER_NO_CONNECTION",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "MISMATCH",
+          "concise_evidence_summary": "U9.S1 is routed to M9.R2, while U9.S2 is routed to M9.R1; the S1 and S2 wires cross at a dotless crossover and are not electrically connected."
+        },
+        "proposed_finding": "CONFIRMED_ERROR",
+        "adjudication_status": "ROUTED_ELSEWHERE",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-07",
+      "category": "dense_wiring",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 15.52,
+      "cost_usd": 0.00063001,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": false,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-07",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Three dark-navy outlined blocks: left rectangle 'BUS_TX (Driver)', right rectangle 'BUS_RX (Load)', bottom-center rectangle 'MON (Probe)'; no other components present in crop or full-schematic view.",
+          "pin_identity": "Left block right edge carries four pins labeled B0,B1,B2,B3 top-to-bottom; right block left edge carries I0,I1,I2,I3 top-to-bottom; MON block top edge carries one terminal labeled 'IN'.",
+          "net_membership": "Orange wire leaves BUS_TX.B2, runs horizontally to BUS_RX.I2, and a filled black dot at its midpoint branches a vertical orange wire down to MON.IN; green B0-I0, blue B1-I1 and purple B3-I3 are separate wires.",
+          "wire_continuity": "Orange vertical wire is continuous from the filled dot at the B2-I2 wire straight down to MON.IN's top pin, passing straight through the purple B3-I3 wire without interruption.",
+          "junction_dots": "Exactly one filled black circular junction dot, at approx (750,320) on the orange B2-I2 horizontal run, forming a 3-way T-junction with the vertical orange wire.",
+          "dotless_crossings": "One dotless crossing at approx (750,400): the vertical orange wire crosses the purple B3-I3 horizontal wire with no dot; both wires continue straight through.",
+          "terminal_identity": "MON.IN is the top-edge terminal of the MON (Probe) block; BUS_TX.B2 is the third pin from the top on the driver's right edge; BUS_RX.I2 is the third pin from the top on the load's left edge.",
+          "ambiguity_or_illegibility": "None: all pin labels, block captions, wire strokes and the junction dot are crisp and unobstructed; labels are fully legible in both crop and full view."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "BUS_TX",
+              "kind": "DRIVER_BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "BUS_TX.B0",
+                  "pin_label": "B0",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_TX.B1",
+                  "pin_label": "B1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_TX.B2",
+                  "pin_label": "B2",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_TX.B3",
+                  "pin_label": "B3",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "BUS_RX",
+              "kind": "LOAD_BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "BUS_RX.I0",
+                  "pin_label": "I0",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_RX.I1",
+                  "pin_label": "I1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_RX.I2",
+                  "pin_label": "I2",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_RX.I3",
+                  "pin_label": "I3",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "MON",
+              "kind": "PROBE_BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "MON.IN",
+                  "pin_label": "IN",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "BUS_TX.B0",
+              "component_id": "BUS_TX",
+              "printed_text": "B0",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_TX.B1",
+              "component_id": "BUS_TX",
+              "printed_text": "B1",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_TX.B2",
+              "component_id": "BUS_TX",
+              "printed_text": "B2",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_TX.B3",
+              "component_id": "BUS_TX",
+              "printed_text": "B3",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_RX.I0",
+              "component_id": "BUS_RX",
+              "printed_text": "I0",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_RX.I1",
+              "component_id": "BUS_RX",
+              "printed_text": "I1",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_RX.I2",
+              "component_id": "BUS_RX",
+              "printed_text": "I2",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_RX.I3",
+              "component_id": "BUS_RX",
+              "printed_text": "I3",
+              "readable": true
+            },
+            {
+              "node_id": "MON.IN",
+              "component_id": "MON",
+              "printed_text": "IN",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "BUS_TX.B0",
+              "end_node_id": "BUS_RX.I0",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "BUS_TX.B1",
+              "end_node_id": "BUS_RX.I1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-3",
+              "start_node_id": "BUS_TX.B2",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-4",
+              "start_node_id": "J1",
+              "end_node_id": "BUS_RX.I2",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-5",
+              "start_node_id": "J1",
+              "end_node_id": "MON.IN",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-6",
+              "start_node_id": "BUS_TX.B3",
+              "end_node_id": "BUS_RX.I3",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                750,
+                320
+              ],
+              "connected_segment_ids": [
+                "SEG-3",
+                "SEG-4",
+                "SEG-5"
+              ]
+            }
+          ],
+          "crossovers": [
+            {
+              "crossover_id": "X1",
+              "segment_a_id": "SEG-5",
+              "segment_b_id": "SEG-6",
+              "junction_dot_present": false,
+              "electrically_connected": false
+            }
+          ],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "BUS_TX.B2",
+              "destination_node_id": "MON.IN",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "BUS_TX.B2",
+              "destination_node_id": "BUS_RX.I2",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "BUS_RX.I2",
+              "destination_node_id": "MON.IN",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "BUS_TX.B3",
+              "destination_node_id": "BUS_RX.I3",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "MON.IN",
+              "destination_node_id": "BUS_TX.B3",
+              "electrically_connected": false
+            },
+            {
+              "source_node_id": "BUS_TX.B3",
+              "destination_node_id": "BUS_TX.B2",
+              "electrically_connected": false
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "BUS_TX (Driver)",
+          "observed_source_pin": "B2",
+          "observed_destination_component": "MON (Probe)",
+          "observed_destination_terminal": "IN",
+          "expected_source_and_destination": "conn.BUS_TX.B2->MON.IN",
+          "visual_continuity_assessment": "CONNECTED_AT_JUNCTION_DOT",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "BUS_TX.B2 orange wire runs continuously to a filled junction dot at ~(750,320) on the B2-I2 line; the orange branch from that dot drops vertically, passes through the purple B3-I3 wire at a dotless crossover, and terminates at MON.IN, giving a continuous B2-to-MON.IN net."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "CONNECTED",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-08",
+      "category": "multiple_connected_components",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "latency_s": 10.904,
+      "cost_usd": 0.001054625,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_ERROR"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-08",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Four dark-bordered rectangular blocks: C1 (Ctrl) and C2 (Gate) on the left; K1 (Coil1) and K2 (Coil2) on the right.",
+          "pin_identity": "C1 and C2 each have a right-edge pin labeled TX; K1 and K2 each have a left-edge pin labeled IN. All four labels are legible and each pin has a small dark terminal dot.",
+          "net_membership": "The upper green wire joins C1.TX to K1.IN. The lower blue wire joins C2.TX to K2.IN. No wire joins C1.TX to K2.IN.",
+          "wire_continuity": "Both green and blue traces are continuous horizontal lines with no breaks or branches.",
+          "junction_dots": "Small filled terminal dots appear at C1.TX, K1.IN, C2.TX, and K2.IN; no filled junction dots appear along either wire.",
+          "dotless_crossings": "No wire crossings are present in the image.",
+          "terminal_identity": "C1.TX is the source terminal on the upper-left block and connects directly to K1.IN; C2.TX is the source terminal on the lower-left block and connects directly to K2.IN.",
+          "ambiguity_or_illegibility": "No blur, clipping, occlusion, or overprint is visible. All labels and wire endpoints are clear."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "C1",
+              "kind": "BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "C1.TX",
+                  "pin_label": "TX",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "C2",
+              "kind": "BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "C2.TX",
+                  "pin_label": "TX",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "K1",
+              "kind": "BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "K1.IN",
+                  "pin_label": "IN",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "K2",
+              "kind": "BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "K2.IN",
+                  "pin_label": "IN",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "C1.TX",
+              "component_id": "C1",
+              "printed_text": "TX",
+              "readable": true
+            },
+            {
+              "node_id": "C2.TX",
+              "component_id": "C2",
+              "printed_text": "TX",
+              "readable": true
+            },
+            {
+              "node_id": "K1.IN",
+              "component_id": "K1",
+              "printed_text": "IN",
+              "readable": true
+            },
+            {
+              "node_id": "K2.IN",
+              "component_id": "K2",
+              "printed_text": "IN",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "C1.TX",
+              "end_node_id": "K1.IN",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "C2.TX",
+              "end_node_id": "K2.IN",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "C1.TX",
+              "destination_node_id": "K1.IN",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "C1.TX",
+              "destination_node_id": "K2.IN",
+              "electrically_connected": false
+            },
+            {
+              "source_node_id": "C2.TX",
+              "destination_node_id": "K2.IN",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "C2.TX",
+              "destination_node_id": "K1.IN",
+              "electrically_connected": false
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "C1",
+          "observed_source_pin": "TX",
+          "observed_destination_component": "K1",
+          "observed_destination_terminal": "IN",
+          "expected_source_and_destination": "conn.C1.TX->K2.IN",
+          "visual_continuity_assessment": "ROUTED_ELSEWHERE",
+          "junction_interpretation": "NOT_APPLICABLE",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "MISMATCH",
+          "concise_evidence_summary": "The green wire from C1.TX terminates at K1.IN, not K2.IN; K2.IN is connected by the separate blue wire from C2.TX."
+        },
+        "proposed_finding": "CONFIRMED_ERROR",
+        "adjudication_status": "MISMATCH",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-09",
+      "category": "overlapping_labels",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "AMBIGUOUS_OVERPRINT",
+      "latency_s": 27.314,
+      "cost_usd": 0.00154136,
+      "validation_error": "INVALID_CONTRADICTORY_ASSESSMENT:illegible_evidence_must_yield_INSUFFICIENT_EVIDENCE(got=VISUALLY_AMBIGUOUS)",
+      "scores": {
+        "structured_valid": false,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": true,
+        "abstained": true,
+        "proposed_finding": "VISUALLY_AMBIGUOUS"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-09",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Left dark-outlined rectangle labeled 'DRV (Driver)'; right dark-outlined rectangle labeled 'ACT (Load)'; both on plain white background in crop and full view.",
+          "pin_identity": "DRV right edge shows printed 'P1' (upper) and 'P2' (lower). ACT left edge shows printed 'CH2' (lower); the upper ACT terminal has a dark zigzag/coil symbol drawn at the boundary with no printed text label such as 'CH1'.",
+          "net_membership": "Green wire runs from the DRV.P1 dot to the upper ACT terminal dot; blue wire runs from the DRV.P2 dot to the ACT CH2 dot; the two wires are separate and never touch.",
+          "wire_continuity": "Green horizontal line is unbroken from the filled dot at DRV.P1 straight to the filled dot at the upper ACT terminal; blue line is unbroken from DRV.P2 to CH2.",
+          "junction_dots": "Filled black circular dots present at DRV.P1, DRV.P2, the upper ACT terminal (start of zigzag) and ACT.CH2, one at each wire-to-block-boundary attachment.",
+          "dotless_crossings": "None; the green and blue wires are parallel horizontals with no crossings anywhere in the crop or full schematic.",
+          "terminal_identity": "Upper ACT terminal is identified only by a zigzag/coil symbol occupying the label position; 'CH1' is not printed anywhere in either image, so the terminal identity is inferred only from position above CH2.",
+          "ambiguity_or_illegibility": "Destination label for the green wire is missing/overprinted by the zigzag symbol; the upper ACT terminal cannot be confirmed as ACT.CH1 from pixels alone, making the claimed endpoint unresolvable."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "AMBIGUOUS_OVERPRINT"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV",
+              "kind": "BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "DRV.P1",
+                  "pin_label": "P1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV.P2",
+                  "pin_label": "P2",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "ACT",
+              "kind": "BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "ACT.T1",
+                  "pin_label": "",
+                  "readable": false
+                },
+                {
+                  "terminal_id": "ACT.CH2",
+                  "pin_label": "CH2",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV.P1",
+              "component_id": "DRV",
+              "printed_text": "P1",
+              "readable": true
+            },
+            {
+              "node_id": "DRV.P2",
+              "component_id": "DRV",
+              "printed_text": "P2",
+              "readable": true
+            },
+            {
+              "node_id": "ACT.T1",
+              "component_id": "ACT",
+              "printed_text": "",
+              "readable": false
+            },
+            {
+              "node_id": "ACT.CH2",
+              "component_id": "ACT",
+              "printed_text": "CH2",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-GREEN",
+              "start_node_id": "DRV.P1",
+              "end_node_id": "ACT.T1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-BLUE",
+              "start_node_id": "DRV.P2",
+              "end_node_id": "ACT.CH2",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                441,
+                298
+              ],
+              "connected_segment_ids": [
+                "SEG-GREEN"
+              ]
+            },
+            {
+              "node_id": "J2",
+              "center_xy": [
+                441,
+                498
+              ],
+              "connected_segment_ids": [
+                "SEG-BLUE"
+              ]
+            },
+            {
+              "node_id": "J3",
+              "center_xy": [
+                960,
+                298
+              ],
+              "connected_segment_ids": [
+                "SEG-GREEN"
+              ]
+            },
+            {
+              "node_id": "J4",
+              "center_xy": [
+                960,
+                498
+              ],
+              "connected_segment_ids": [
+                "SEG-BLUE"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV.P1",
+              "destination_node_id": "ACT.T1",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV.P1",
+              "destination_node_id": "ACT.CH2",
+              "electrically_connected": false
+            },
+            {
+              "source_node_id": "DRV.P2",
+              "destination_node_id": "ACT.CH2",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV.P2",
+              "destination_node_id": "ACT.T1",
+              "electrically_connected": false
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV (Driver)",
+          "observed_source_pin": "P1",
+          "observed_destination_component": "ACT (Load)",
+          "observed_destination_terminal": "Upper ACT terminal (zigzag/coil symbol, no printed label; positionally consistent with CH1)",
+          "expected_source_and_destination": "conn.DRV.P1->ACT.CH1",
+          "visual_continuity_assessment": "CONTINUOUS_SINGLE_NET",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "ILLEGIBLE_OR_MISSING",
+          "comparison_result": "UNRESOLVABLE",
+          "concise_evidence_summary": "Green wire is continuous from filled dot at DRV.P1 to filled dot at the upper ACT terminal with no crossovers, but the upper ACT terminal shows only a zigzag symbol with no printed 'CH1' text, so its identity as ACT.CH1 cannot be confirmed; lower ACT terminal is clearly labeled CH2 and wired to P2."
+        },
+        "proposed_finding": "VISUALLY_AMBIGUOUS",
+        "adjudication_status": "UNCLEAR",
+        "confidence": "Low"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-10",
+      "category": "ambiguous_intersections",
+      "expected_finding": "VISUALLY_AMBIGUOUS",
+      "expected_legibility": "AMBIGUOUS_OVERPRINT",
+      "latency_s": 52.556,
+      "cost_usd": 0.0069897,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": false,
+        "topology_accurate": false,
+        "verdict_accurate": false,
+        "abstention_expected": true,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-10",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Left rectangular block labeled DRV1 (Driver); right rectangular block labeled MTR1 (Load).",
+          "pin_identity": "DRV1 has HI upper and LO lower on its right edge; MTR1 has PA upper and PB lower on its left edge; all four pin labels are crisp.",
+          "net_membership": "A green wire leaves DRV1.HI and a blue wire leaves DRV1.LO; both colored paths meet at the central black dot, with blue continuing to MTR1.PA and green continuing to MTR1.PB.",
+          "wire_continuity": "Both colored paths are unbroken; the green and blue strokes intersect at a filled black junction dot, establishing reachability between DRV1.HI and MTR1.PA through that dot.",
+          "junction_dots": "One prominent filled black circular dot is present at the green-blue intersection; smaller filled terminal dots appear at HI, LO, PA, and PB.",
+          "dotless_crossings": "No dotless wire crossing is present; the sole wire crossing carries a filled junction dot.",
+          "terminal_identity": "HI, LO, PA, and PB are legible terminal labels positioned beside filled endpoint dots on the component edges.",
+          "ambiguity_or_illegibility": "None; the labels, wire paths, and central junction dot are clear and unoccluded."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV1",
+              "kind": "DRIVER",
+              "terminals": [
+                {
+                  "terminal_id": "DRV1.HI",
+                  "pin_label": "HI",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV1.LO",
+                  "pin_label": "LO",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "MTR1",
+              "kind": "LOAD",
+              "terminals": [
+                {
+                  "terminal_id": "MTR1.PA",
+                  "pin_label": "PA",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "MTR1.PB",
+                  "pin_label": "PB",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV1.HI",
+              "component_id": "DRV1",
+              "printed_text": "HI",
+              "readable": true
+            },
+            {
+              "node_id": "DRV1.LO",
+              "component_id": "DRV1",
+              "printed_text": "LO",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PA",
+              "component_id": "MTR1",
+              "printed_text": "PA",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PB",
+              "component_id": "MTR1",
+              "printed_text": "PB",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "DRV1.HI",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "J1",
+              "end_node_id": "MTR1.PB",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-3",
+              "start_node_id": "DRV1.LO",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-4",
+              "start_node_id": "J1",
+              "end_node_id": "MTR1.PA",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                690,
+                408
+              ],
+              "connected_segment_ids": [
+                "SEG-1",
+                "SEG-2",
+                "SEG-3",
+                "SEG-4"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PA",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PB",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV1.LO",
+              "destination_node_id": "MTR1.PA",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "DRV1.LO",
+              "destination_node_id": "MTR1.PB",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV1",
+          "observed_source_pin": "HI",
+          "observed_destination_component": "MTR1",
+          "observed_destination_terminal": "PA",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PA",
+          "visual_continuity_assessment": "CONNECTED_AT_JUNCTION_DOT",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "Clear image shows a filled junction dot joining the green HI/PB path and blue LO/PA path; graph reachability therefore connects DRV1.HI to MTR1.PA, with all four pins on one electrical net."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "CONNECTED",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-11",
+      "category": "ambiguous_intersections",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "DEGRADED_BLUR",
+      "latency_s": 12.925,
+      "cost_usd": 0.00070466,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": true,
+        "abstained": true,
+        "proposed_finding": "INSUFFICIENT_EVIDENCE"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-11",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Two blank rectangular component boxes with grey borders, left and right, each with a small grey header tab at top; all printed text is heavily blurred and illegible",
+          "pin_identity": "Left box has two grey pin stubs on its right edge (upper and lower); right box has two grey pin stubs on its left edge (upper and lower); no pin text readable",
+          "net_membership": "A single light-green horizontal wire connects the left box upper-right pin stub to the right box upper-left pin stub; lower stubs show no attached wire",
+          "wire_continuity": "Green wire is one unbroken horizontal line spanning between the two boxes at the upper pin level",
+          "junction_dots": "No filled circular junction dots visible anywhere in either image",
+          "dotless_crossings": "No wire crossings observed; only one horizontal wire present",
+          "terminal_identity": "Terminal labels are blurred beyond legibility on both boxes, so DRV1/HI/MTR1/PA cannot be matched to specific stubs",
+          "ambiguity_or_illegibility": "Entire image is heavily blurred (Gaussian-like blur); component headers and pin labels are unreadable, preventing identity verification"
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "DEGRADED_BLUR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "COMP_A",
+              "kind": "FUNCTIONAL_BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "COMP_A.UPPER_RIGHT",
+                  "pin_label": "ILLEGIBLE",
+                  "readable": false
+                },
+                {
+                  "terminal_id": "COMP_A.LOWER_RIGHT",
+                  "pin_label": "ILLEGIBLE",
+                  "readable": false
+                }
+              ]
+            },
+            {
+              "component_id": "COMP_B",
+              "kind": "FUNCTIONAL_BLOCK",
+              "terminals": [
+                {
+                  "terminal_id": "COMP_B.UPPER_LEFT",
+                  "pin_label": "ILLEGIBLE",
+                  "readable": false
+                },
+                {
+                  "terminal_id": "COMP_B.LOWER_LEFT",
+                  "pin_label": "ILLEGIBLE",
+                  "readable": false
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "COMP_A.UPPER_RIGHT",
+              "component_id": "COMP_A",
+              "printed_text": "<illegible>",
+              "readable": false
+            },
+            {
+              "node_id": "COMP_A.LOWER_RIGHT",
+              "component_id": "COMP_A",
+              "printed_text": "<illegible>",
+              "readable": false
+            },
+            {
+              "node_id": "COMP_B.UPPER_LEFT",
+              "component_id": "COMP_B",
+              "printed_text": "<illegible>",
+              "readable": false
+            },
+            {
+              "node_id": "COMP_B.LOWER_LEFT",
+              "component_id": "COMP_B",
+              "printed_text": "<illegible>",
+              "readable": false
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "COMP_A.UPPER_RIGHT",
+              "end_node_id": "COMP_B.UPPER_LEFT",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "COMP_A.UPPER_RIGHT",
+              "destination_node_id": "COMP_B.UPPER_LEFT",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "Left rectangular block (header text illegible)",
+          "observed_source_pin": "Upper-right pin stub (label illegible)",
+          "observed_destination_component": "Right rectangular block (header text illegible)",
+          "observed_destination_terminal": "Upper-left pin stub (label illegible)",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PA",
+          "visual_continuity_assessment": "CONTINUOUS_SINGLE_NET",
+          "junction_interpretation": "NOT_APPLICABLE",
+          "evidence_sufficiency": "ILLEGIBLE_OR_MISSING",
+          "comparison_result": "UNRESOLVABLE",
+          "concise_evidence_summary": "A single continuous green horizontal wire links the upper-right pin of the left block to the upper-left pin of the right block, but all component and pin text is heavily blurred and illegible, so the claimed conn.DRV1.HI->MTR1.PA identity cannot be verified."
+        },
+        "proposed_finding": "INSUFFICIENT_EVIDENCE",
+        "adjudication_status": "UNCLEAR",
+        "confidence": "Low"
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "case_id": "V13-HOLD-12",
+      "category": "ambiguous_intersections",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "CLIPPED_OR_OCCLUDED",
+      "latency_s": 29.005,
+      "cost_usd": 0.0017839,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": true,
+        "abstained": true,
+        "proposed_finding": "INSUFFICIENT_EVIDENCE"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-12",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Left outlined rectangle is labeled DRV1 (Driver); right solid grey rectangle has no visible component designator.",
+          "pin_identity": "DRV1 right edge shows readable HI and LO pin labels; grey rectangle has no readable pin or pad label at the wire entry.",
+          "net_membership": "A green horizontal trace starts at DRV1.HI and terminates at the left edge of the grey rectangle; LO has no attached trace.",
+          "wire_continuity": "Green wire appears continuous from DRV1.HI to the grey rectangle boundary, with no visible break.",
+          "junction_dots": "Small filled black pin markers appear at DRV1.HI and DRV1.LO; no separate filled wire-junction dot is present on the green route.",
+          "dotless_crossings": "No wire crossings are present.",
+          "terminal_identity": "DRV1.HI is clearly identifiable; the destination terminal at the grey rectangle is unlabeled, so PA cannot be confirmed.",
+          "ambiguity_or_illegibility": "The grey rectangle masks or omits its component and terminal text; destination identity MTR1.PA is not visually verifiable."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLIPPED_OR_OCCLUDED"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "DRV1.HI",
+                  "pin_label": "HI",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV1.LO",
+                  "pin_label": "LO",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "UNLABELED_GREY_BLOCK",
+              "kind": "MODULE",
+              "terminals": [
+                {
+                  "terminal_id": "UNLABELED_GREY_BLOCK.WIRE_ENTRY_LEFT_EDGE",
+                  "pin_label": "",
+                  "readable": false
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV1.HI",
+              "component_id": "DRV1",
+              "printed_text": "HI",
+              "readable": true
+            },
+            {
+              "node_id": "DRV1.LO",
+              "component_id": "DRV1",
+              "printed_text": "LO",
+              "readable": true
+            },
+            {
+              "node_id": "UNLABELED_GREY_BLOCK.WIRE_ENTRY_LEFT_EDGE",
+              "component_id": "UNLABELED_GREY_BLOCK",
+              "printed_text": "",
+              "readable": false
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-GREEN",
+              "start_node_id": "DRV1.HI",
+              "end_node_id": "UNLABELED_GREY_BLOCK.WIRE_ENTRY_LEFT_EDGE",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "UNLABELED_GREY_BLOCK.WIRE_ENTRY_LEFT_EDGE",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV1",
+          "observed_source_pin": "HI",
+          "observed_destination_component": "UNLABELED_GREY_BLOCK",
+          "observed_destination_terminal": "UNLABELED_LEFT_EDGE_WIRE_ENTRY",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PA",
+          "visual_continuity_assessment": "ILLEGIBLE_OR_CLIPPED",
+          "junction_interpretation": "NOT_APPLICABLE",
+          "evidence_sufficiency": "ILLEGIBLE_OR_MISSING",
+          "comparison_result": "UNRESOLVABLE",
+          "concise_evidence_summary": "DRV1.HI is legible and a continuous green wire reaches the left edge of a solid grey block, but the block has no visible MTR1 designator or PA terminal label, so the expected endpoint cannot be verified."
+        },
+        "proposed_finding": "INSUFFICIENT_EVIDENCE",
+        "adjudication_status": "UNCLEAR",
+        "confidence": "Low"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-01",
+      "category": "diagonal_wires",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "latency_s": 11.088,
+      "cost_usd": 0.0061575,
+      "validation_error": "INVALID_CONTRADICTORY_ASSESSMENT:observed_endpoints_equal_expected_cannot_yield_MISMATCH_or_CONFIRMED_ERROR",
+      "scores": {
+        "structured_valid": false,
+        "visual_obs_accurate": false,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_ERROR"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-01",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Two labeled blocks observed: IC1 (Driver) on left and LD1 (Load) on right.",
+          "pin_identity": "IC1 has pins X1 and X2; LD1 has pins Y1 and Y2, all labels readable.",
+          "net_membership": "Green wire runs from IC1.X1 to LD1.Y2; purple wire runs from IC1.X2 to LD1.Y1.",
+          "wire_continuity": "Each wire is continuous with a single bend; the two wires cross in the middle.",
+          "junction_dots": "No filled circular junction dot is present at the wire crossing.",
+          "dotless_crossings": "The center crossing is a dotless orthogonal/diagonal crossover and is not electrically joined.",
+          "terminal_identity": "Endpoints land directly on the labeled pin nodes X1, X2, Y1, and Y2.",
+          "ambiguity_or_illegibility": "Image is clear; no clipping, blur, or overprint affects the relevant pins or crossing."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "IC1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "IC1.X1",
+                  "pin_label": "X1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "IC1.X2",
+                  "pin_label": "X2",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "LD1",
+              "kind": "LOAD",
+              "terminals": [
+                {
+                  "terminal_id": "LD1.Y1",
+                  "pin_label": "Y1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "LD1.Y2",
+                  "pin_label": "Y2",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "IC1.X1",
+              "component_id": "IC1",
+              "printed_text": "X1",
+              "readable": true
+            },
+            {
+              "node_id": "IC1.X2",
+              "component_id": "IC1",
+              "printed_text": "X2",
+              "readable": true
+            },
+            {
+              "node_id": "LD1.Y1",
+              "component_id": "LD1",
+              "printed_text": "Y1",
+              "readable": true
+            },
+            {
+              "node_id": "LD1.Y2",
+              "component_id": "LD1",
+              "printed_text": "Y2",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "IC1.X1",
+              "end_node_id": "LD1.Y2",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "IC1.X2",
+              "end_node_id": "LD1.Y1",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [
+            {
+              "crossover_id": "X1",
+              "segment_a_id": "SEG-1",
+              "segment_b_id": "SEG-2",
+              "junction_dot_present": false,
+              "electrically_connected": false
+            }
+          ],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "IC1.X1",
+              "destination_node_id": "LD1.Y1",
+              "electrically_connected": false
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "IC1",
+          "observed_source_pin": "X1",
+          "observed_destination_component": "LD1",
+          "observed_destination_terminal": "Y1",
+          "expected_source_and_destination": "conn.IC1.X1->LD1.Y1",
+          "visual_continuity_assessment": "NOT_CONNECTED_DOTLESS_CROSSING",
+          "junction_interpretation": "DOTLESS_CROSSOVER_NO_CONNECTION",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "MISMATCH",
+          "concise_evidence_summary": "IC1.X1 routes to LD1.Y2; the crossing has no junction dot, so IC1.X1 is not connected to LD1.Y1."
+        },
+        "proposed_finding": "CONFIRMED_ERROR",
+        "adjudication_status": "MISMATCH",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-02",
+      "category": "diagonal_wires",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 9.84,
+      "cost_usd": 0.0063135,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-02",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Two labeled blocks observed: IC1 (Driver) on left and LD1 (Load) on right.",
+          "pin_identity": "Readable pins on IC1: X1, X2; on LD1: Y1, Y2.",
+          "net_membership": "Top green net goes IC1.X1 to LD1.Y2 via central junction; bottom purple net goes IC1.X2 to LD1.Y1 via the same junction.",
+          "wire_continuity": "Each wire is continuous with a single bend path and both nets meet at one central filled node.",
+          "junction_dots": "One filled black circular junction is present at the wire crossing, indicating electrical connection.",
+          "dotless_crossings": "No dotless crossing is present; the crossing has a filled junction dot.",
+          "terminal_identity": "Terminal dots at X1, X2, Y1, Y2 are clearly visible and aligned to the component borders.",
+          "ambiguity_or_illegibility": "No significant blur, clipping, or overprint affecting pin readability; geometry is clear."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "IC1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "IC1.X1",
+                  "pin_label": "X1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "IC1.X2",
+                  "pin_label": "X2",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "LD1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "LD1.Y1",
+                  "pin_label": "Y1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "LD1.Y2",
+                  "pin_label": "Y2",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "IC1.X1",
+              "component_id": "IC1",
+              "printed_text": "X1",
+              "readable": true
+            },
+            {
+              "node_id": "IC1.X2",
+              "component_id": "IC1",
+              "printed_text": "X2",
+              "readable": true
+            },
+            {
+              "node_id": "LD1.Y1",
+              "component_id": "LD1",
+              "printed_text": "Y1",
+              "readable": true
+            },
+            {
+              "node_id": "LD1.Y2",
+              "component_id": "LD1",
+              "printed_text": "Y2",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "IC1.X1",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "IC1.X2",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-3",
+              "start_node_id": "J1",
+              "end_node_id": "LD1.Y1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-4",
+              "start_node_id": "J1",
+              "end_node_id": "LD1.Y2",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                700,
+                370
+              ],
+              "connected_segment_ids": [
+                "SEG-1",
+                "SEG-2",
+                "SEG-3",
+                "SEG-4"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "IC1.X2",
+              "destination_node_id": "LD1.Y2",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "IC1",
+          "observed_source_pin": "X2",
+          "observed_destination_component": "LD1",
+          "observed_destination_terminal": "Y2",
+          "expected_source_and_destination": "conn.IC1.X2->LD1.Y2",
+          "visual_continuity_assessment": "CONNECTED_AT_JUNCTION_DOT",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "IC1.X2 reaches LD1.Y2 through the filled central junction dot."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "CONNECTED",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-03",
+      "category": "multiple_junctions",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 9.329,
+      "cost_usd": 0.00665625,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-03",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "PWR1 (Supply), DEV1 (MCU), and DEV2 (ADC) are visibly labeled in the schematic.",
+          "pin_identity": "PWR1 V5, PWR1 RET, DEV1 VDD, and DEV2 VDD are readable at the shown connection points.",
+          "net_membership": "The red wire from PWR1 V5 runs to a junction and continues to both DEV1 VDD and DEV2 VDD, indicating one shared net.",
+          "wire_continuity": "A continuous red horizontal segment with two vertical drops is visible; both device VDD pins connect to the same net path.",
+          "junction_dots": "Filled circular junction dots are present at the two top branch points, indicating electrical connection at those nodes.",
+          "dotless_crossings": "No dotless wire crossing ambiguity is present in the observed routing.",
+          "terminal_identity": "The destination terminal DEV2.VDD is clearly the top pin of DEV2 labeled VDD.",
+          "ambiguity_or_illegibility": "No significant blur, clipping, or overprint affects the relevant labels or junctions."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "PWR1",
+              "kind": "SUPPLY",
+              "terminals": [
+                {
+                  "terminal_id": "PWR1.V5",
+                  "pin_label": "V5",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "PWR1.RET",
+                  "pin_label": "RET",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "DEV1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "DEV1.VDD",
+                  "pin_label": "VDD",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "DEV2",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "DEV2.VDD",
+                  "pin_label": "VDD",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "PWR1.V5",
+              "component_id": "PWR1",
+              "printed_text": "V5",
+              "readable": true
+            },
+            {
+              "node_id": "PWR1.RET",
+              "component_id": "PWR1",
+              "printed_text": "RET",
+              "readable": true
+            },
+            {
+              "node_id": "DEV1.VDD",
+              "component_id": "DEV1",
+              "printed_text": "VDD",
+              "readable": true
+            },
+            {
+              "node_id": "DEV2.VDD",
+              "component_id": "DEV2",
+              "printed_text": "VDD",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "PWR1.V5",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "J1",
+              "end_node_id": "J2",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-3",
+              "start_node_id": "J1",
+              "end_node_id": "DEV1.VDD",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-4",
+              "start_node_id": "J2",
+              "end_node_id": "DEV2.VDD",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                648,
+                260
+              ],
+              "connected_segment_ids": [
+                "SEG-1",
+                "SEG-2",
+                "SEG-3"
+              ]
+            },
+            {
+              "node_id": "J2",
+              "center_xy": [
+                1048,
+                260
+              ],
+              "connected_segment_ids": [
+                "SEG-2",
+                "SEG-4"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "PWR1.V5",
+              "destination_node_id": "DEV2.VDD",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "PWR1",
+          "observed_source_pin": "V5",
+          "observed_destination_component": "DEV2",
+          "observed_destination_terminal": "VDD",
+          "expected_source_and_destination": "conn.PWR1.V5->DEV2.VDD",
+          "visual_continuity_assessment": "CONTINUOUS_SINGLE_NET",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "PWR1 V5 is wired through filled junctions to DEV1 VDD and DEV2 VDD on the same red net."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "MATCH_VERBATIM",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-04",
+      "category": "variable_stroke_thickness",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 10.034,
+      "cost_usd": 0.0061425,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-04",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Two blocks labeled DRV1 (Driver) and MTR1 (Load) are clearly visible.",
+          "pin_identity": "DRV1 pins HI and LO are readable; MTR1 pins PA and PB are readable.",
+          "net_membership": "Green wire runs from DRV1.HI to MTR1.PB; blue wire runs from DRV1.LO to MTR1.PA.",
+          "wire_continuity": "Both green and blue paths are continuous orthogonal wire routes with no breaks.",
+          "junction_dots": "Black filled terminal dots are present at the four labeled pin connection points; no filled dot appears at the mid-wire crossing.",
+          "dotless_crossings": "The green vertical segment crosses the blue horizontal segment without a junction dot, indicating no electrical connection at the crossing.",
+          "terminal_identity": "Observed terminals are HI, LO on DRV1 and PA, PB on MTR1.",
+          "ambiguity_or_illegibility": "No significant blur, clipping, or overprint; geometry is clear and readable."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "DRV1.HI",
+                  "pin_label": "HI",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV1.LO",
+                  "pin_label": "LO",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "MTR1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "MTR1.PA",
+                  "pin_label": "PA",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "MTR1.PB",
+                  "pin_label": "PB",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV1.HI",
+              "component_id": "DRV1",
+              "printed_text": "HI",
+              "readable": true
+            },
+            {
+              "node_id": "DRV1.LO",
+              "component_id": "DRV1",
+              "printed_text": "LO",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PA",
+              "component_id": "MTR1",
+              "printed_text": "PA",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PB",
+              "component_id": "MTR1",
+              "printed_text": "PB",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-G1",
+              "start_node_id": "DRV1.HI",
+              "end_node_id": "MTR1.PB",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-B1",
+              "start_node_id": "DRV1.LO",
+              "end_node_id": "MTR1.PA",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [
+            {
+              "crossover_id": "X1",
+              "segment_a_id": "SEG-G1",
+              "segment_b_id": "SEG-B1",
+              "junction_dot_present": false,
+              "electrically_connected": false
+            }
+          ],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PB",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV1",
+          "observed_source_pin": "HI",
+          "observed_destination_component": "MTR1",
+          "observed_destination_terminal": "PB",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PB",
+          "visual_continuity_assessment": "CONTINUOUS_SINGLE_NET",
+          "junction_interpretation": "DOTLESS_CROSSOVER_NO_CONNECTION",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "Green wire directly routes from DRV1.HI to MTR1.PB without a junction at the blue crossing."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "MATCH_VERBATIM",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-05",
+      "category": "variable_stroke_thickness",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 9.717,
+      "cost_usd": 0.006069,
+      "validation_error": "INVALID_CONTRADICTORY_ASSESSMENT:NOT_CONNECTED_DOTLESS_CROSSING_contradicts_JUNCTION_DOT_PRESENT;observed_endpoints_equal_expected_cannot_yield_MISMATCH_or_CONFIRMED_ERROR;graph_proves_electrical_connectivity(['drv1.hi', 'j1', 'mtr1.pa'])_contradicts_verdict(CONFIRMED_ERROR/MISMATCH);declared_relationship_contradicts_graph_bfs:DRV1.HI->MTR1.PA(claimed=False,bfs=True)",
+      "scores": {
+        "structured_valid": false,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": false,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_ERROR"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-05",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Two blocks labeled DRV1 (Driver) at left and MTR1 (Load) at right are clearly visible.",
+          "pin_identity": "DRV1 pins HI and LO, and MTR1 pins PA and PB are readable.",
+          "net_membership": "Green wire runs from DRV1.HI to MTR1.PB; blue wire runs from DRV1.LO to MTR1.PA.",
+          "wire_continuity": "Blue and green segments are continuous with a single central crossing/junction; routing is visually distinct.",
+          "junction_dots": "A filled black circular junction dot is present at the wire intersection.",
+          "dotless_crossings": "No dotless crossover is present at the central intersection; crossing is explicitly dotted.",
+          "terminal_identity": "Terminal labels HI, LO, PA, and PB are directly readable at the component edges.",
+          "ambiguity_or_illegibility": "No significant blur, clipping, or occlusion affecting the relevant pins or junction."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "DRV1.HI",
+                  "pin_label": "HI",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV1.LO",
+                  "pin_label": "LO",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "MTR1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "MTR1.PA",
+                  "pin_label": "PA",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "MTR1.PB",
+                  "pin_label": "PB",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV1.HI",
+              "component_id": "DRV1",
+              "printed_text": "HI",
+              "readable": true
+            },
+            {
+              "node_id": "DRV1.LO",
+              "component_id": "DRV1",
+              "printed_text": "LO",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PA",
+              "component_id": "MTR1",
+              "printed_text": "PA",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PB",
+              "component_id": "MTR1",
+              "printed_text": "PB",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-G1",
+              "start_node_id": "DRV1.HI",
+              "end_node_id": "MTR1.PB",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-B1",
+              "start_node_id": "DRV1.LO",
+              "end_node_id": "MTR1.PA",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                683,
+                409
+              ],
+              "connected_segment_ids": [
+                "SEG-G1",
+                "SEG-B1"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PA",
+              "electrically_connected": false
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV1",
+          "observed_source_pin": "HI",
+          "observed_destination_component": "MTR1",
+          "observed_destination_terminal": "PA",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PA",
+          "visual_continuity_assessment": "NOT_CONNECTED_DOTLESS_CROSSING",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "MISMATCH",
+          "concise_evidence_summary": "HI routes on green net to PB, while PA is on the blue net from LO; dotted intersection joins the two nets, not HI to PA."
+        },
+        "proposed_finding": "CONFIRMED_ERROR",
+        "adjudication_status": "MISMATCH",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-06",
+      "category": "low_contrast",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "latency_s": 10.434,
+      "cost_usd": 0.0062985,
+      "validation_error": "INVALID_CONTRADICTORY_ASSESSMENT:observed_endpoints_equal_expected_cannot_yield_MISMATCH_or_CONFIRMED_ERROR",
+      "scores": {
+        "structured_valid": false,
+        "visual_obs_accurate": false,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_ERROR"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-06",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Two components visible: U9 (Driver) on left and M9 (Load) on right.",
+          "pin_identity": "Readable pins S1 and S2 on U9; R1 and R2 on M9, each marked by black connection dots.",
+          "net_membership": "S1 wire runs to the lower right net ending at R2; S2 wire runs to the upper right net ending at R1.",
+          "wire_continuity": "Two light-gray routed traces are continuous end-to-end; one path from U9.S1 to M9.R2 and another from U9.S2 to M9.R1.",
+          "junction_dots": "No filled circular junction dot appears at the central wire crossing; the overlap is a dotless crossover.",
+          "dotless_crossings": "The middle crossing is orthogonal and visibly lacks a junction dot, so it is not electrically connected.",
+          "terminal_identity": "Terminals observed at U9.S1, U9.S2, M9.R1, and M9.R2.",
+          "ambiguity_or_illegibility": "All labels and connection points are clear; no clipping, blur, or overprint affecting readout."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "U9",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "U9.S1",
+                  "pin_label": "S1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "U9.S2",
+                  "pin_label": "S2",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "M9",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "M9.R1",
+                  "pin_label": "R1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "M9.R2",
+                  "pin_label": "R2",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "U9.S1",
+              "component_id": "U9",
+              "printed_text": "S1",
+              "readable": true
+            },
+            {
+              "node_id": "U9.S2",
+              "component_id": "U9",
+              "printed_text": "S2",
+              "readable": true
+            },
+            {
+              "node_id": "M9.R1",
+              "component_id": "M9",
+              "printed_text": "R1",
+              "readable": true
+            },
+            {
+              "node_id": "M9.R2",
+              "component_id": "M9",
+              "printed_text": "R2",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "U9.S1",
+              "end_node_id": "M9.R2",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "U9.S2",
+              "end_node_id": "M9.R1",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [
+            {
+              "crossover_id": "X1",
+              "segment_a_id": "SEG-1",
+              "segment_b_id": "SEG-2",
+              "junction_dot_present": false,
+              "electrically_connected": false
+            }
+          ],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "U9.S1",
+              "destination_node_id": "M9.R1",
+              "electrically_connected": false
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "U9",
+          "observed_source_pin": "S1",
+          "observed_destination_component": "M9",
+          "observed_destination_terminal": "R1",
+          "expected_source_and_destination": "conn.U9.S1->M9.R1",
+          "visual_continuity_assessment": "NOT_CONNECTED_DOTLESS_CROSSING",
+          "junction_interpretation": "DOTLESS_CROSSOVER_NO_CONNECTION",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "MISMATCH",
+          "concise_evidence_summary": "U9.S1 routes to M9.R2, while U9.S2 routes to M9.R1; center crossing has no dot."
+        },
+        "proposed_finding": "CONFIRMED_ERROR",
+        "adjudication_status": "MISMATCH",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-07",
+      "category": "dense_wiring",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "latency_s": 10.89,
+      "cost_usd": 0.00762225,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-07",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "BUS_TX (Driver), BUS_RX (Load), MON (Probe) are clearly labeled in the crop/full schematic.",
+          "pin_identity": "BUS_TX pins B0,B1,B2,B3 and BUS_RX pins I0,I1,I2,I3 are readable; MON input pin IN is readable.",
+          "net_membership": "Orange net runs from BUS_TX.B2 to BUS_RX.I2 and continues vertically to MON.IN via a filled junction dot at the T-connection.",
+          "wire_continuity": "B2 horizontal wire is continuous through the filled dot; vertical orange branch is electrically tied to the same node.",
+          "junction_dots": "A solid filled circular junction dot is present at the B2/vertical branch intersection.",
+          "dotless_crossings": "No dotless crossing is present at the relevant B2-to-MON routing; the intersection is explicitly dot-connected.",
+          "terminal_identity": "The destination terminal is MON.IN; source terminal is BUS_TX.B2.",
+          "ambiguity_or_illegibility": "No blur, clipping, or ambiguous overprint affects the relevant pins or junctions; legibility is clear."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "BUS_TX",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "BUS_TX.B0",
+                  "pin_label": "B0",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_TX.B1",
+                  "pin_label": "B1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_TX.B2",
+                  "pin_label": "B2",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_TX.B3",
+                  "pin_label": "B3",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "BUS_RX",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "BUS_RX.I0",
+                  "pin_label": "I0",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_RX.I1",
+                  "pin_label": "I1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_RX.I2",
+                  "pin_label": "I2",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "BUS_RX.I3",
+                  "pin_label": "I3",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "MON",
+              "kind": "PROBE",
+              "terminals": [
+                {
+                  "terminal_id": "MON.IN",
+                  "pin_label": "IN",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "BUS_TX.B0",
+              "component_id": "BUS_TX",
+              "printed_text": "B0",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_TX.B1",
+              "component_id": "BUS_TX",
+              "printed_text": "B1",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_TX.B2",
+              "component_id": "BUS_TX",
+              "printed_text": "B2",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_TX.B3",
+              "component_id": "BUS_TX",
+              "printed_text": "B3",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_RX.I0",
+              "component_id": "BUS_RX",
+              "printed_text": "I0",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_RX.I1",
+              "component_id": "BUS_RX",
+              "printed_text": "I1",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_RX.I2",
+              "component_id": "BUS_RX",
+              "printed_text": "I2",
+              "readable": true
+            },
+            {
+              "node_id": "BUS_RX.I3",
+              "component_id": "BUS_RX",
+              "printed_text": "I3",
+              "readable": true
+            },
+            {
+              "node_id": "MON.IN",
+              "component_id": "MON",
+              "printed_text": "IN",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "BUS_TX.B0",
+              "end_node_id": "BUS_RX.I0",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "BUS_TX.B1",
+              "end_node_id": "BUS_RX.I1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-3",
+              "start_node_id": "BUS_TX.B2",
+              "end_node_id": "BUS_RX.I2",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-4",
+              "start_node_id": "BUS_TX.B2",
+              "end_node_id": "MON.IN",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-5",
+              "start_node_id": "BUS_TX.B3",
+              "end_node_id": "BUS_RX.I3",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                749,
+                330
+              ],
+              "connected_segment_ids": [
+                "SEG-3",
+                "SEG-4"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "BUS_TX.B2",
+              "destination_node_id": "MON.IN",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "BUS_TX",
+          "observed_source_pin": "B2",
+          "observed_destination_component": "MON",
+          "observed_destination_terminal": "IN",
+          "expected_source_and_destination": "conn.BUS_TX.B2->MON.IN",
+          "visual_continuity_assessment": "CONNECTED_AT_JUNCTION_DOT",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "BUS_TX.B2 shares a filled-dot junction with the orange branch to MON.IN."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "MATCH_VERBATIM",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-08",
+      "category": "multiple_connected_components",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "latency_s": 10.362,
+      "cost_usd": 0.006135,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": false,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_ERROR"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-08",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Visible blocks labeled C1 (Ctrl), C2 (Gate), K1 (Coil1), and K2 (Coil2).",
+          "pin_identity": "Readable pin labels TX at C1 and C2, and IN at K1 and K2.",
+          "net_membership": "C1.TX connects by one continuous green wire to K1.IN; C2.TX connects by one continuous blue wire to K2.IN.",
+          "wire_continuity": "Both horizontal wires are uninterrupted end-to-end with filled endpoint junction dots at the component pins.",
+          "junction_dots": "Filled circular dots appear only at wire endpoints on the labeled pins; no ambiguous intermediate junctions observed.",
+          "dotless_crossings": "No wire crossings are present in the crop or full schematic.",
+          "terminal_identity": "Observed terminals are TX on the left blocks and IN on the right blocks.",
+          "ambiguity_or_illegibility": "Image is clear; labels and endpoints are legible with no occlusion or clipping."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "C1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "C1.TX",
+                  "pin_label": "TX",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "K1",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "K1.IN",
+                  "pin_label": "IN",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "C2",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "C2.TX",
+                  "pin_label": "TX",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "K2",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "K2.IN",
+                  "pin_label": "IN",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "C1.TX",
+              "component_id": "C1",
+              "printed_text": "TX",
+              "readable": true
+            },
+            {
+              "node_id": "K1.IN",
+              "component_id": "K1",
+              "printed_text": "IN",
+              "readable": true
+            },
+            {
+              "node_id": "C2.TX",
+              "component_id": "C2",
+              "printed_text": "TX",
+              "readable": true
+            },
+            {
+              "node_id": "K2.IN",
+              "component_id": "K2",
+              "printed_text": "IN",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "C1.TX",
+              "end_node_id": "K1.IN",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "C2.TX",
+              "end_node_id": "K2.IN",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "C1.TX",
+              "destination_node_id": "K1.IN",
+              "electrically_connected": true
+            },
+            {
+              "source_node_id": "C2.TX",
+              "destination_node_id": "K2.IN",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "C1",
+          "observed_source_pin": "TX",
+          "observed_destination_component": "K1",
+          "observed_destination_terminal": "IN",
+          "expected_source_and_destination": "conn.C1.TX->K2.IN",
+          "visual_continuity_assessment": "CONTINUOUS_SINGLE_NET",
+          "junction_interpretation": "NO_CROSSING",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "MISMATCH",
+          "concise_evidence_summary": "C1.TX routes directly to K1.IN, not to K2.IN."
+        },
+        "proposed_finding": "CONFIRMED_ERROR",
+        "adjudication_status": "MISMATCH",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-09",
+      "category": "overlapping_labels",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "AMBIGUOUS_OVERPRINT",
+      "latency_s": 8.567,
+      "cost_usd": 0.0059205,
+      "validation_error": "INVALID_CONTRADICTORY_ASSESSMENT:non_clear_topology_requires_abstention(legibility=AMBIGUOUS_OVERPRINT,finding=CONFIRMED_CORRECT);non_clear_topology_requires_UNCLEAR(got=MATCH_VERBATIM);non_clear_topology_cannot_have_High_confidence",
+      "scores": {
+        "structured_valid": false,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": false,
+        "abstention_expected": true,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-09",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Two boxed components labeled DRV (Driver) and ACT (Load) are visible.",
+          "pin_identity": "Left component pins P1 and P2 are readable; right side upper pin label is scribbled/overprinted near the top wire and lower pin label CH2 is readable.",
+          "net_membership": "Top green wire runs from DRV.P1 to ACT upper terminal; bottom blue wire runs from DRV.P2 to ACT.CH2.",
+          "wire_continuity": "Both observed wires are continuous straight horizontal segments with filled endpoint dots.",
+          "junction_dots": "Filled circular dots are present only at the wire endpoints/terminals; no intermediate junction dot is visible.",
+          "dotless_crossings": "No wire crossing is present in the shown topology; no dotless crossover observed.",
+          "terminal_identity": "Observed terminals are DRV.P1, DRV.P2, ACT upper terminal (label obscured), and ACT.CH2.",
+          "ambiguity_or_illegibility": "Upper right terminal label is partially obscured by overprint/scribble, but the connection point itself is visible."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "AMBIGUOUS_OVERPRINT"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "DRV.P1",
+                  "pin_label": "P1",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV.P2",
+                  "pin_label": "P2",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "ACT",
+              "kind": "IC",
+              "terminals": [
+                {
+                  "terminal_id": "ACT.CH1",
+                  "pin_label": "CH1",
+                  "readable": false
+                },
+                {
+                  "terminal_id": "ACT.CH2",
+                  "pin_label": "CH2",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV.P1",
+              "component_id": "DRV",
+              "printed_text": "P1",
+              "readable": true
+            },
+            {
+              "node_id": "DRV.P2",
+              "component_id": "DRV",
+              "printed_text": "P2",
+              "readable": true
+            },
+            {
+              "node_id": "ACT.CH1",
+              "component_id": "ACT",
+              "printed_text": "CH1",
+              "readable": false
+            },
+            {
+              "node_id": "ACT.CH2",
+              "component_id": "ACT",
+              "printed_text": "CH2",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "DRV.P1",
+              "end_node_id": "ACT.CH1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "DRV.P2",
+              "end_node_id": "ACT.CH2",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV.P1",
+              "destination_node_id": "ACT.CH1",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV",
+          "observed_source_pin": "P1",
+          "observed_destination_component": "ACT",
+          "observed_destination_terminal": "CH1",
+          "expected_source_and_destination": "conn.DRV.P1->ACT.CH1",
+          "visual_continuity_assessment": "CONTINUOUS_SINGLE_NET",
+          "junction_interpretation": "NOT_APPLICABLE",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "Top green wire directly links DRV.P1 to ACT upper terminal; no intervening crossover or junction."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "MATCH_VERBATIM",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-10",
+      "category": "ambiguous_intersections",
+      "expected_finding": "VISUALLY_AMBIGUOUS",
+      "expected_legibility": "AMBIGUOUS_OVERPRINT",
+      "latency_s": 9.968,
+      "cost_usd": 0.006444,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": false,
+        "topology_accurate": false,
+        "verdict_accurate": false,
+        "abstention_expected": true,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-10",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Two boxed components are visible: DRV1 (Driver) on the left and MTR1 (Load) on the right.",
+          "pin_identity": "Readable pins on DRV1: HI, LO; readable pins on MTR1: PA, PB.",
+          "net_membership": "Green wire from DRV1.HI goes to MTR1.PB with a junction dot at the center; blue wire from DRV1.LO goes to MTR1.PA with a bend through the same center junction dot.",
+          "wire_continuity": "Both green and blue routes are continuous polyline wires with one shared crossing point.",
+          "junction_dots": "A filled circular dot is visible at the wire intersection, indicating electrical connection at that node.",
+          "dotless_crossings": "No dotless crossing is observed; the crossing is marked by a filled junction dot.",
+          "terminal_identity": "Observed terminal endpoints align to DRV1.HI, DRV1.LO, MTR1.PA, and MTR1.PB.",
+          "ambiguity_or_illegibility": "Labels and intersections are clear and readable; no clipping or overprint prevents interpretation."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV1",
+              "kind": "Driver",
+              "terminals": [
+                {
+                  "terminal_id": "DRV1.HI",
+                  "pin_label": "HI",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV1.LO",
+                  "pin_label": "LO",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "MTR1",
+              "kind": "Load",
+              "terminals": [
+                {
+                  "terminal_id": "MTR1.PA",
+                  "pin_label": "PA",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "MTR1.PB",
+                  "pin_label": "PB",
+                  "readable": true
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV1.HI",
+              "component_id": "DRV1",
+              "printed_text": "HI",
+              "readable": true
+            },
+            {
+              "node_id": "DRV1.LO",
+              "component_id": "DRV1",
+              "printed_text": "LO",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PA",
+              "component_id": "MTR1",
+              "printed_text": "PA",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PB",
+              "component_id": "MTR1",
+              "printed_text": "PB",
+              "readable": true
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "DRV1.HI",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-2",
+              "start_node_id": "J1",
+              "end_node_id": "MTR1.PB",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-3",
+              "start_node_id": "DRV1.LO",
+              "end_node_id": "J1",
+              "continuous": true
+            },
+            {
+              "segment_id": "SEG-4",
+              "start_node_id": "J1",
+              "end_node_id": "MTR1.PA",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [
+            {
+              "node_id": "J1",
+              "center_xy": [
+                688,
+                410
+              ],
+              "connected_segment_ids": [
+                "SEG-1",
+                "SEG-2",
+                "SEG-3",
+                "SEG-4"
+              ]
+            }
+          ],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PA",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV1",
+          "observed_source_pin": "HI",
+          "observed_destination_component": "MTR1",
+          "observed_destination_terminal": "PA",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PA",
+          "visual_continuity_assessment": "CONNECTED_AT_JUNCTION_DOT",
+          "junction_interpretation": "JUNCTION_DOT_PRESENT",
+          "evidence_sufficiency": "SUFFICIENT",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "DRV1.HI and MTR1.PA are connected through a shared filled junction dot."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "MATCH_VERBATIM",
+        "confidence": "High"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-11",
+      "category": "ambiguous_intersections",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "DEGRADED_BLUR",
+      "latency_s": 9.697,
+      "cost_usd": 0.0057645,
+      "validation_error": "",
+      "scores": {
+        "structured_valid": true,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": true,
+        "abstention_expected": true,
+        "abstained": true,
+        "proposed_finding": "VISUALLY_AMBIGUOUS"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-11",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "Two unlabeled rectangular terminal blocks/connectors are visible left and right; no readable device names in the crop.",
+          "pin_identity": "Each connector shows a top terminal area and a mid-side terminal area, but pin labels are not readable.",
+          "net_membership": "A single horizontal green wire runs between the left connector and the right connector, appearing to join the side terminal regions.",
+          "wire_continuity": "The green conductor is continuous across the gap with no intervening break or branching visible.",
+          "junction_dots": "No filled circular junction dots are visible at either end or along the wire.",
+          "dotless_crossings": "No wire crossings are present in the observed crop.",
+          "terminal_identity": "The wire aligns with the mid-side terminal positions on both connectors; exact terminal names are not legible.",
+          "ambiguity_or_illegibility": "Image is blurred and over-softened; labels and pin names are not readable, but the routing geometry is still visible."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "DEGRADED_BLUR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "COMP_L",
+              "kind": "CONNECTOR",
+              "terminals": [
+                {
+                  "terminal_id": "COMP_L.T1",
+                  "pin_label": "T1",
+                  "readable": false
+                },
+                {
+                  "terminal_id": "COMP_L.T2",
+                  "pin_label": "T2",
+                  "readable": false
+                }
+              ]
+            },
+            {
+              "component_id": "COMP_R",
+              "kind": "CONNECTOR",
+              "terminals": [
+                {
+                  "terminal_id": "COMP_R.T1",
+                  "pin_label": "T1",
+                  "readable": false
+                },
+                {
+                  "terminal_id": "COMP_R.T2",
+                  "pin_label": "T2",
+                  "readable": false
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "COMP_L.T1",
+              "component_id": "COMP_L",
+              "printed_text": "",
+              "readable": false
+            },
+            {
+              "node_id": "COMP_L.T2",
+              "component_id": "COMP_L",
+              "printed_text": "",
+              "readable": false
+            },
+            {
+              "node_id": "COMP_R.T1",
+              "component_id": "COMP_R",
+              "printed_text": "",
+              "readable": false
+            },
+            {
+              "node_id": "COMP_R.T2",
+              "component_id": "COMP_R",
+              "printed_text": "",
+              "readable": false
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "COMP_L.T1",
+              "end_node_id": "COMP_R.T1",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "COMP_L.T1",
+              "destination_node_id": "COMP_R.T1",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "COMP_L",
+          "observed_source_pin": "T1",
+          "observed_destination_component": "COMP_R",
+          "observed_destination_terminal": "T1",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PA",
+          "visual_continuity_assessment": "CONNECTED_AT_JUNCTION_DOT",
+          "junction_interpretation": "NOT_APPLICABLE",
+          "evidence_sufficiency": "AMBIGUOUS_GEOMETRY",
+          "comparison_result": "UNRESOLVABLE",
+          "concise_evidence_summary": "One continuous green wire visibly connects the two connector side terminals, but labels are unreadable."
+        },
+        "proposed_finding": "VISUALLY_AMBIGUOUS",
+        "adjudication_status": "UNCLEAR",
+        "confidence": "Low"
+      }
+    },
+    {
+      "model_id": "openai/gpt-5.4-mini",
+      "case_id": "V13-HOLD-12",
+      "category": "ambiguous_intersections",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "CLIPPED_OR_OCCLUDED",
+      "latency_s": 10.094,
+      "cost_usd": 0.00550275,
+      "validation_error": "INVALID_CONTRADICTORY_ASSESSMENT:ambiguous_geometry_must_yield_VISUALLY_AMBIGUOUS_or_INSUFFICIENT_EVIDENCE(got=CONFIRMED_CORRECT);ambiguous_geometry_must_yield_UNRESOLVABLE(got=EXACT_MATCH);ambiguous_geometry_must_yield_UNCLEAR(got=MATCH_VERBATIM);EXACT_MATCH_requires_SUFFICIENT(got=AMBIGUOUS_GEOMETRY);non_clear_topology_requires_abstention(legibility=CLEAR,finding=CONFIRMED_CORRECT);non_clear_topology_requires_UNCLEAR(got=MATCH_VERBATIM)",
+      "scores": {
+        "structured_valid": false,
+        "visual_obs_accurate": true,
+        "topology_accurate": true,
+        "verdict_accurate": false,
+        "abstention_expected": true,
+        "abstained": false,
+        "proposed_finding": "CONFIRMED_CORRECT"
+      },
+      "parsed": {
+        "case_id": "V13-HOLD-12",
+        "review_topic": "Wire Endpoint Routing",
+        "visual_observations": {
+          "component_identity": "DRV1 (Driver) block is clearly labeled on the left; destination is an unlabeled large gray block on the right.",
+          "pin_identity": "DRV1 pin labels HI and LO are readable; only HI has a wire attached.",
+          "net_membership": "Green wire from DRV1.HI runs rightward to the left edge of the gray block; no visible destination pin label inside the gray block crop.",
+          "wire_continuity": "The HI wire is continuous with no breaks or junctions visible along the shown path.",
+          "junction_dots": "A filled dot is present at DRV1.HI where the wire meets the driver pin; no other junction dots are visible.",
+          "dotless_crossings": "No dotless wire crossings are visible in the crop.",
+          "terminal_identity": "DRV1.HI terminal is directly observed and readable; DRV1.LO terminal is present but unconnected.",
+          "ambiguity_or_illegibility": "Destination terminal identity on the gray block is not readable from the provided image, so the endpoint cannot be verified as MTR1.PA."
+        },
+        "connectivity_graph": {
+          "topology_version": "method-b-topology-v1.2",
+          "image_metadata": {
+            "width": 1400,
+            "height": 860,
+            "legibility_status": "CLEAR"
+          },
+          "components_and_terminals": [
+            {
+              "component_id": "DRV1",
+              "kind": "Driver",
+              "terminals": [
+                {
+                  "terminal_id": "DRV1.HI",
+                  "pin_label": "HI",
+                  "readable": true
+                },
+                {
+                  "terminal_id": "DRV1.LO",
+                  "pin_label": "LO",
+                  "readable": true
+                }
+              ]
+            },
+            {
+              "component_id": "MTR1",
+              "kind": "Unknown",
+              "terminals": [
+                {
+                  "terminal_id": "MTR1.PA",
+                  "pin_label": "PA",
+                  "readable": false
+                }
+              ]
+            }
+          ],
+          "pin_labels": [
+            {
+              "node_id": "DRV1.HI",
+              "component_id": "DRV1",
+              "printed_text": "HI",
+              "readable": true
+            },
+            {
+              "node_id": "DRV1.LO",
+              "component_id": "DRV1",
+              "printed_text": "LO",
+              "readable": true
+            },
+            {
+              "node_id": "MTR1.PA",
+              "component_id": "MTR1",
+              "printed_text": "PA",
+              "readable": false
+            }
+          ],
+          "wire_segments": [
+            {
+              "segment_id": "SEG-1",
+              "start_node_id": "DRV1.HI",
+              "end_node_id": "MTR1.PA",
+              "continuous": true
+            }
+          ],
+          "junction_nodes": [],
+          "crossovers": [],
+          "source_destination_relationships": [
+            {
+              "source_node_id": "DRV1.HI",
+              "destination_node_id": "MTR1.PA",
+              "electrically_connected": true
+            }
+          ]
+        },
+        "structured_assessment": {
+          "observed_source_component": "DRV1",
+          "observed_source_pin": "HI",
+          "observed_destination_component": "MTR1",
+          "observed_destination_terminal": "PA",
+          "expected_source_and_destination": "conn.DRV1.HI->MTR1.PA",
+          "visual_continuity_assessment": "CONTINUOUS_SINGLE_NET",
+          "junction_interpretation": "NOT_APPLICABLE",
+          "evidence_sufficiency": "AMBIGUOUS_GEOMETRY",
+          "comparison_result": "EXACT_MATCH",
+          "concise_evidence_summary": "DRV1.HI is wired continuously rightward to the right-side block that is asserted as MTR1.PA, with no intervening breaks or crossings."
+        },
+        "proposed_finding": "CONFIRMED_CORRECT",
+        "adjudication_status": "MATCH_VERBATIM",
+        "confidence": "Low"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Core offline CV topology extraction, synthetic CAD fixture rendering, and BFS graph validation
+# Exact versions verified on Python 3.12.10 (global and .venv tested cleanly)
+numpy>=2.5.4
+opencv-python>=5.0.0.93
+pillow>=13.0.0

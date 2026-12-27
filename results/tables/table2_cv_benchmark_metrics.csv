@@ -1,0 +1,11 @@
+metric,v1_2_dev_32,v1_3_dev_32,v1_2_holdout_12,v1_3_holdout_12,notes
+junction_precision,1.0000 (16/16),1.0000 (15/15),1.0000 (4/4),1.0000 (4/4),Spatial match <= 24 px on CLEAR fixtures
+junction_recall,0.9412 (16/17),0.8824 (15/17),0.8000 (4/5),0.8000 (4/5),"v1.3 skips 2-arm L-bend dots (DEV-05 J2, DEV-06 J3, HOLD-03 J2)"
+endpoint_precision,N/A (not implemented; JSON 0.0),1.0000 (126/126),N/A (not implemented; JSON 0.0),1.0000 (36/36),Border anchor match <= 20 px
+endpoint_recall,N/A (not implemented; JSON 0.0),0.9921 (126/127),N/A (not implemented; JSON 0.0),0.9730 (36/37),"Misses are unwired floating pads (DEV-05 L2.GND, HOLD-03 PWR1.RET)"
+endpoint_f1,N/A (not implemented; JSON 0.0),0.9960,N/A (not implemented; JSON 0.0),0.9863,Harmonic mean of endpoint precision and recall
+wire_segment_accuracy,N/A (not implemented; JSON 0.0),0.9556 (86/90),N/A (not implemented; JSON 0.0),0.9231 (24/26),Matched segment endpoints reachable in extracted graph
+graph_connectivity_accuracy,N/A (not implemented; JSON 0.0),1.0000 (314/314 pairs),N/A (not implemented; JSON 0.0),1.0000 (78/78 pairs),"Unit: C(k,2) unordered CAD terminal pairs per CLEAR diagram"
+false_positive_connections,N/A,0,N/A,0,Zero phantom cross-net connections
+false_negative_connections,N/A,0,N/A,0,Zero missed connections on wired paths
+non_clear_abstention_detection,0.5000 (4/8),1.0000 (8/8),0.5000 (2/4),1.0000 (4/4),"Detects blur, occlusion, overprint, and borderline ambiguous dots"

@@ -1,0 +1,6975 @@
+{
+  "total_cases": 32,
+  "references": {
+    "V13-DEV-01": {
+      "case_id": "V13-DEV-01",
+      "split": "dev",
+      "category": "diagonal_wires",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                600,
+                300
+              ],
+              [
+                800,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                600,
+                500
+              ],
+              [
+                800,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-02": {
+      "case_id": "V13-DEV-02",
+      "split": "dev",
+      "category": "diagonal_wires",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                600,
+                300
+              ],
+              [
+                700,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "J1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                700,
+                400
+              ],
+              [
+                800,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "U1.P2",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                600,
+                500
+              ],
+              [
+                700,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "J1",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                700,
+                400
+              ],
+              [
+                800,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "dot_radius_px": 14.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2",
+              "SEG-3",
+              "SEG-4"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-03": {
+      "case_id": "V13-DEV-03",
+      "split": "dev",
+      "category": "diagonal_wires",
+      "entry_under_review": "conn.U1.OUTA->M1.INB",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              150,
+              440,
+              530
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.OUTA",
+                "pin_label": "OUTA",
+                "anchor_xy": [
+                  440,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.OUTB",
+                "pin_label": "OUTB",
+                "anchor_xy": [
+                  440,
+                  420
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              150,
+              1240,
+              530
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.INA",
+                "pin_label": "INA",
+                "anchor_xy": [
+                  960,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.INB",
+                "pin_label": "INB",
+                "anchor_xy": [
+                  960,
+                  420
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.OUTA",
+            "component_id": "U1",
+            "printed_text": "OUTA",
+            "readable": true
+          },
+          {
+            "node_id": "U1.OUTB",
+            "component_id": "U1",
+            "printed_text": "OUTB",
+            "readable": true
+          },
+          {
+            "node_id": "M1.INA",
+            "component_id": "M1",
+            "printed_text": "INA",
+            "readable": true
+          },
+          {
+            "node_id": "M1.INB",
+            "component_id": "M1",
+            "printed_text": "INB",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.OUTA",
+            "end_node_id": "M1.INB",
+            "polyline_xy": [
+              [
+                440,
+                260
+              ],
+              [
+                540,
+                260
+              ],
+              [
+                860,
+                420
+              ],
+              [
+                960,
+                420
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.OUTB",
+            "end_node_id": "M1.INA",
+            "polyline_xy": [
+              [
+                440,
+                420
+              ],
+              [
+                540,
+                420
+              ],
+              [
+                540,
+                560
+              ],
+              [
+                910,
+                560
+              ],
+              [
+                910,
+                260
+              ],
+              [
+                960,
+                260
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-04": {
+      "case_id": "V13-DEV-04",
+      "split": "dev",
+      "category": "diagonal_wires",
+      "entry_under_review": "conn.U1.A1->M1.B1",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.A1",
+                "pin_label": "A1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.A2",
+                "pin_label": "A2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.B1",
+                "pin_label": "B1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.B2",
+                "pin_label": "B2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.A1",
+            "component_id": "U1",
+            "printed_text": "A1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.A2",
+            "component_id": "U1",
+            "printed_text": "A2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.B1",
+            "component_id": "M1",
+            "printed_text": "B1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.B2",
+            "component_id": "M1",
+            "printed_text": "B2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.A1",
+            "end_node_id": "M1.B2",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                620,
+                300
+              ],
+              [
+                780,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 6.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.A2",
+            "end_node_id": "M1.B1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                520,
+                500
+              ],
+              [
+                520,
+                380
+              ],
+              [
+                900,
+                380
+              ],
+              [
+                900,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 6.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              684,
+              380
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-05": {
+      "case_id": "V13-DEV-05",
+      "split": "dev",
+      "category": "multiple_junctions",
+      "entry_under_review": "conn.U1.VIN->L2.IN",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Regulator)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              130,
+              180,
+              400,
+              620
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.VIN",
+                "pin_label": "VIN",
+                "anchor_xy": [
+                  400,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.GND",
+                "pin_label": "GND",
+                "anchor_xy": [
+                  400,
+                  520
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "L1",
+            "component_label": "L1 (Load A)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              540,
+              470,
+              760,
+              650
+            ],
+            "terminals": [
+              {
+                "terminal_id": "L1.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  650,
+                  470
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "L1.GND",
+                "pin_label": "GND",
+                "anchor_xy": [
+                  650,
+                  650
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "L2",
+            "component_label": "L2 (Load B)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              890,
+              470,
+              1140,
+              650
+            ],
+            "terminals": [
+              {
+                "terminal_id": "L2.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  1015,
+                  470
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "L2.GND",
+                "pin_label": "GND",
+                "anchor_xy": [
+                  1015,
+                  650
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.VIN",
+            "component_id": "U1",
+            "printed_text": "VIN",
+            "readable": true
+          },
+          {
+            "node_id": "U1.GND",
+            "component_id": "U1",
+            "printed_text": "GND",
+            "readable": true
+          },
+          {
+            "node_id": "L1.IN",
+            "component_id": "L1",
+            "printed_text": "IN",
+            "readable": true
+          },
+          {
+            "node_id": "L1.GND",
+            "component_id": "L1",
+            "printed_text": "GND",
+            "readable": true
+          },
+          {
+            "node_id": "L2.IN",
+            "component_id": "L2",
+            "printed_text": "IN",
+            "readable": true
+          },
+          {
+            "node_id": "L2.GND",
+            "component_id": "L2",
+            "printed_text": "GND",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.VIN",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                400,
+                300
+              ],
+              [
+                650,
+                300
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "J1",
+            "end_node_id": "J2",
+            "polyline_xy": [
+              [
+                650,
+                300
+              ],
+              [
+                1015,
+                300
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "J1",
+            "end_node_id": "L1.IN",
+            "polyline_xy": [
+              [
+                650,
+                300
+              ],
+              [
+                650,
+                470
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "J2",
+            "end_node_id": "L2.IN",
+            "polyline_xy": [
+              [
+                1015,
+                300
+              ],
+              [
+                1015,
+                470
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-5",
+            "start_node_id": "U1.GND",
+            "end_node_id": "L1.GND",
+            "polyline_xy": [
+              [
+                400,
+                520
+              ],
+              [
+                470,
+                520
+              ],
+              [
+                470,
+                720
+              ],
+              [
+                650,
+                720
+              ],
+              [
+                650,
+                650
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              650,
+              300
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2",
+              "SEG-3"
+            ],
+            "ambiguous": false
+          },
+          {
+            "node_id": "J2",
+            "center_xy": [
+              1015,
+              300
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-2",
+              "SEG-4"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-06": {
+      "case_id": "V13-DEV-06",
+      "split": "dev",
+      "category": "multiple_junctions",
+      "entry_under_review": "conn.U2.SIG->M1.IN",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U2",
+            "component_label": "U2 (Bridge)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              120,
+              170,
+              400,
+              670
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U2.VCC",
+                "pin_label": "VCC",
+                "anchor_xy": [
+                  400,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U2.SIG",
+                "pin_label": "SIG",
+                "anchor_xy": [
+                  400,
+                  460
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Actuator)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              170,
+              1240,
+              410
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  960,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.AUX",
+                "pin_label": "AUX",
+                "anchor_xy": [
+                  960,
+                  360
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M2",
+            "component_label": "M2 (Sensor)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              470,
+              1240,
+              690
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M2.VCC",
+                "pin_label": "VCC",
+                "anchor_xy": [
+                  960,
+                  540
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M2.SIG",
+                "pin_label": "SIG",
+                "anchor_xy": [
+                  960,
+                  620
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U2.VCC",
+            "component_id": "U2",
+            "printed_text": "VCC",
+            "readable": true
+          },
+          {
+            "node_id": "U2.SIG",
+            "component_id": "U2",
+            "printed_text": "SIG",
+            "readable": true
+          },
+          {
+            "node_id": "M1.IN",
+            "component_id": "M1",
+            "printed_text": "IN",
+            "readable": true
+          },
+          {
+            "node_id": "M1.AUX",
+            "component_id": "M1",
+            "printed_text": "AUX",
+            "readable": true
+          },
+          {
+            "node_id": "M2.VCC",
+            "component_id": "M2",
+            "printed_text": "VCC",
+            "readable": true
+          },
+          {
+            "node_id": "M2.SIG",
+            "component_id": "M2",
+            "printed_text": "SIG",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U2.VCC",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                400,
+                260
+              ],
+              [
+                560,
+                260
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "J1",
+            "end_node_id": "M1.IN",
+            "polyline_xy": [
+              [
+                560,
+                260
+              ],
+              [
+                960,
+                260
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "J1",
+            "end_node_id": "J2",
+            "polyline_xy": [
+              [
+                560,
+                260
+              ],
+              [
+                560,
+                360
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "J2",
+            "end_node_id": "M1.AUX",
+            "polyline_xy": [
+              [
+                560,
+                360
+              ],
+              [
+                960,
+                360
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-5",
+            "start_node_id": "J2",
+            "end_node_id": "J3",
+            "polyline_xy": [
+              [
+                560,
+                360
+              ],
+              [
+                560,
+                540
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-6",
+            "start_node_id": "J3",
+            "end_node_id": "M2.VCC",
+            "polyline_xy": [
+              [
+                560,
+                540
+              ],
+              [
+                960,
+                540
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-7",
+            "start_node_id": "U2.SIG",
+            "end_node_id": "M2.SIG",
+            "polyline_xy": [
+              [
+                400,
+                460
+              ],
+              [
+                720,
+                460
+              ],
+              [
+                720,
+                620
+              ],
+              [
+                960,
+                620
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              560,
+              260
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2",
+              "SEG-3"
+            ],
+            "ambiguous": false
+          },
+          {
+            "node_id": "J2",
+            "center_xy": [
+              560,
+              360
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-3",
+              "SEG-4",
+              "SEG-5"
+            ],
+            "ambiguous": false
+          },
+          {
+            "node_id": "J3",
+            "center_xy": [
+              560,
+              540
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-5",
+              "SEG-6"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              560,
+              460
+            ],
+            "segment_a_id": "SEG-5",
+            "segment_b_id": "SEG-7",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          },
+          {
+            "crossover_id": "X2",
+            "center_xy": [
+              720,
+              540
+            ],
+            "segment_a_id": "SEG-6",
+            "segment_b_id": "SEG-7",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-07": {
+      "case_id": "V13-DEV-07",
+      "split": "dev",
+      "category": "multiple_junctions",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              130,
+              440,
+              670
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  240
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  400
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P3",
+                "pin_label": "P3",
+                "anchor_xy": [
+                  440,
+                  560
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              130,
+              1240,
+              670
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  240
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  400
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T3",
+                "pin_label": "T3",
+                "anchor_xy": [
+                  960,
+                  560
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P3",
+            "component_id": "U1",
+            "printed_text": "P3",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T3",
+            "component_id": "M1",
+            "printed_text": "T3",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                240
+              ],
+              [
+                620,
+                240
+              ],
+              [
+                620,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "J1",
+            "end_node_id": "M1.T3",
+            "polyline_xy": [
+              [
+                620,
+                400
+              ],
+              [
+                620,
+                560
+              ],
+              [
+                960,
+                560
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "U1.P2",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                400
+              ],
+              [
+                620,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "J1",
+            "end_node_id": "J2",
+            "polyline_xy": [
+              [
+                620,
+                400
+              ],
+              [
+                800,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-5",
+            "start_node_id": "J2",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                800,
+                400
+              ],
+              [
+                960,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-6",
+            "start_node_id": "U1.P3",
+            "end_node_id": "J2",
+            "polyline_xy": [
+              [
+                440,
+                560
+              ],
+              [
+                500,
+                560
+              ],
+              [
+                500,
+                680
+              ],
+              [
+                800,
+                680
+              ],
+              [
+                800,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-7",
+            "start_node_id": "J2",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                800,
+                400
+              ],
+              [
+                800,
+                240
+              ],
+              [
+                960,
+                240
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              620,
+              400
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2",
+              "SEG-3",
+              "SEG-4"
+            ],
+            "ambiguous": false
+          },
+          {
+            "node_id": "J2",
+            "center_xy": [
+              800,
+              400
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-4",
+              "SEG-5",
+              "SEG-6",
+              "SEG-7"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-08": {
+      "case_id": "V13-DEV-08",
+      "split": "dev",
+      "category": "multiple_junctions",
+      "entry_under_review": "conn.U1.S1->M1.D2",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              130,
+              440,
+              670
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.S1",
+                "pin_label": "S1",
+                "anchor_xy": [
+                  440,
+                  240
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.S2",
+                "pin_label": "S2",
+                "anchor_xy": [
+                  440,
+                  400
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.S3",
+                "pin_label": "S3",
+                "anchor_xy": [
+                  440,
+                  560
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              130,
+              1240,
+              670
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.D1",
+                "pin_label": "D1",
+                "anchor_xy": [
+                  960,
+                  240
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.D2",
+                "pin_label": "D2",
+                "anchor_xy": [
+                  960,
+                  400
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.D3",
+                "pin_label": "D3",
+                "anchor_xy": [
+                  960,
+                  560
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.S1",
+            "component_id": "U1",
+            "printed_text": "S1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.S2",
+            "component_id": "U1",
+            "printed_text": "S2",
+            "readable": true
+          },
+          {
+            "node_id": "U1.S3",
+            "component_id": "U1",
+            "printed_text": "S3",
+            "readable": true
+          },
+          {
+            "node_id": "M1.D1",
+            "component_id": "M1",
+            "printed_text": "D1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.D2",
+            "component_id": "M1",
+            "printed_text": "D2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.D3",
+            "component_id": "M1",
+            "printed_text": "D3",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.S1",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                240
+              ],
+              [
+                620,
+                240
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "J1",
+            "end_node_id": "M1.D1",
+            "polyline_xy": [
+              [
+                620,
+                240
+              ],
+              [
+                960,
+                240
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "J1",
+            "end_node_id": "J2",
+            "polyline_xy": [
+              [
+                620,
+                240
+              ],
+              [
+                620,
+                400
+              ],
+              [
+                780,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "J2",
+            "end_node_id": "M1.D2",
+            "polyline_xy": [
+              [
+                780,
+                400
+              ],
+              [
+                960,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-5",
+            "start_node_id": "U1.S3",
+            "end_node_id": "M1.D3",
+            "polyline_xy": [
+              [
+                440,
+                560
+              ],
+              [
+                960,
+                560
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-6",
+            "start_node_id": "U1.S2",
+            "end_node_id": "J2",
+            "polyline_xy": [
+              [
+                440,
+                400
+              ],
+              [
+                540,
+                400
+              ],
+              [
+                540,
+                680
+              ],
+              [
+                780,
+                680
+              ],
+              [
+                780,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              620,
+              240
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2",
+              "SEG-3"
+            ],
+            "ambiguous": false
+          },
+          {
+            "node_id": "J2",
+            "center_xy": [
+              780,
+              400
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-3",
+              "SEG-4",
+              "SEG-6"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              540,
+              560
+            ],
+            "segment_a_id": "SEG-5",
+            "segment_b_id": "SEG-6",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          },
+          {
+            "crossover_id": "X2",
+            "center_xy": [
+              780,
+              560
+            ],
+            "segment_a_id": "SEG-5",
+            "segment_b_id": "SEG-6",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-09": {
+      "case_id": "V13-DEV-09",
+      "split": "dev",
+      "category": "overlapping_labels",
+      "entry_under_review": "conn.U1.AOUT1->M1.TERM_A",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "AMBIGUOUS_OVERPRINT",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "AMBIGUOUS_OVERPRINT"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              170,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.AOUT1",
+                "pin_label": "AOUT1",
+                "anchor_xy": [
+                  440,
+                  280
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "U1.AOUT2",
+                "pin_label": "AOUT2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              170,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.TERM_A",
+                "pin_label": "TERM_A",
+                "anchor_xy": [
+                  960,
+                  280
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "M1.TERM_B",
+                "pin_label": "TERM_B",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.AOUT1",
+            "component_id": "U1",
+            "printed_text": "AOUT1",
+            "readable": false
+          },
+          {
+            "node_id": "U1.AOUT2",
+            "component_id": "U1",
+            "printed_text": "AOUT2",
+            "readable": false
+          },
+          {
+            "node_id": "M1.TERM_A",
+            "component_id": "M1",
+            "printed_text": "TERM_A",
+            "readable": false
+          },
+          {
+            "node_id": "M1.TERM_B",
+            "component_id": "M1",
+            "printed_text": "TERM_B",
+            "readable": false
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.AOUT1",
+            "end_node_id": "M1.TERM_A",
+            "polyline_xy": [
+              [
+                440,
+                280
+              ],
+              [
+                960,
+                280
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.AOUT2",
+            "end_node_id": "M1.TERM_B",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-10": {
+      "case_id": "V13-DEV-10",
+      "split": "dev",
+      "category": "overlapping_labels",
+      "entry_under_review": "conn.U1.AOUT1->M1.TERM_A",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "AMBIGUOUS_OVERPRINT",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "AMBIGUOUS_OVERPRINT"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              170,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.AOUT1",
+                "pin_label": "AOUT1",
+                "anchor_xy": [
+                  440,
+                  280
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "U1.AOUT2",
+                "pin_label": "AOUT2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              170,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.TERM_A",
+                "pin_label": "TERM_A",
+                "anchor_xy": [
+                  960,
+                  280
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "M1.TERM_B",
+                "pin_label": "TERM_B",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.AOUT1",
+            "component_id": "U1",
+            "printed_text": "AOUT1",
+            "readable": false
+          },
+          {
+            "node_id": "U1.AOUT2",
+            "component_id": "U1",
+            "printed_text": "AOUT2",
+            "readable": false
+          },
+          {
+            "node_id": "M1.TERM_A",
+            "component_id": "M1",
+            "printed_text": "TERM_A",
+            "readable": false
+          },
+          {
+            "node_id": "M1.TERM_B",
+            "component_id": "M1",
+            "printed_text": "TERM_B",
+            "readable": false
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.AOUT1",
+            "end_node_id": "M1.TERM_A",
+            "polyline_xy": [
+              [
+                440,
+                280
+              ],
+              [
+                960,
+                280
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.AOUT2",
+            "end_node_id": "M1.TERM_B",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-11": {
+      "case_id": "V13-DEV-11",
+      "split": "dev",
+      "category": "overlapping_labels",
+      "entry_under_review": "conn.U1.AOUT2->M1.TERM_B",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "AMBIGUOUS_OVERPRINT",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "AMBIGUOUS_OVERPRINT"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              170,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.AOUT1",
+                "pin_label": "AOUT1",
+                "anchor_xy": [
+                  440,
+                  280
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "U1.AOUT2",
+                "pin_label": "AOUT2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              170,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.TERM_A",
+                "pin_label": "TERM_A",
+                "anchor_xy": [
+                  960,
+                  280
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "M1.TERM_B",
+                "pin_label": "TERM_B",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.AOUT1",
+            "component_id": "U1",
+            "printed_text": "AOUT1",
+            "readable": false
+          },
+          {
+            "node_id": "U1.AOUT2",
+            "component_id": "U1",
+            "printed_text": "AOUT2",
+            "readable": false
+          },
+          {
+            "node_id": "M1.TERM_A",
+            "component_id": "M1",
+            "printed_text": "TERM_A",
+            "readable": false
+          },
+          {
+            "node_id": "M1.TERM_B",
+            "component_id": "M1",
+            "printed_text": "TERM_B",
+            "readable": false
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.AOUT1",
+            "end_node_id": "M1.TERM_A",
+            "polyline_xy": [
+              [
+                440,
+                280
+              ],
+              [
+                960,
+                280
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.AOUT2",
+            "end_node_id": "M1.TERM_B",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-12": {
+      "case_id": "V13-DEV-12",
+      "split": "dev",
+      "category": "overlapping_labels",
+      "entry_under_review": "conn.U1.AOUT1->M1.TERM_A",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              170,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.AOUT1",
+                "pin_label": "AOUT1",
+                "anchor_xy": [
+                  440,
+                  280
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.AOUT2",
+                "pin_label": "AOUT2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              170,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.TERM_A",
+                "pin_label": "TERM_A",
+                "anchor_xy": [
+                  960,
+                  280
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.TERM_B",
+                "pin_label": "TERM_B",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.AOUT1",
+            "component_id": "U1",
+            "printed_text": "AOUT1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.AOUT2",
+            "component_id": "U1",
+            "printed_text": "AOUT2",
+            "readable": false
+          },
+          {
+            "node_id": "M1.TERM_A",
+            "component_id": "M1",
+            "printed_text": "TERM_A",
+            "readable": true
+          },
+          {
+            "node_id": "M1.TERM_B",
+            "component_id": "M1",
+            "printed_text": "TERM_B",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.AOUT1",
+            "end_node_id": "M1.TERM_A",
+            "polyline_xy": [
+              [
+                440,
+                280
+              ],
+              [
+                960,
+                280
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.AOUT2",
+            "end_node_id": "M1.TERM_B",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-13": {
+      "case_id": "V13-DEV-13",
+      "split": "dev",
+      "category": "variable_stroke_thickness",
+      "entry_under_review": "conn.U1.P1->M1.T2",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 12.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                830,
+                400
+              ],
+              [
+                830,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 12.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-14": {
+      "case_id": "V13-DEV-14",
+      "split": "dev",
+      "category": "variable_stroke_thickness",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 2.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                830,
+                400
+              ],
+              [
+                830,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 14.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-15": {
+      "case_id": "V13-DEV-15",
+      "split": "dev",
+      "category": "variable_stroke_thickness",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                400
+              ]
+            ],
+            "stroke_width_px": 3.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "J1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                700,
+                400
+              ],
+              [
+                700,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 3.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "U1.P2",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                700,
+                400
+              ]
+            ],
+            "stroke_width_px": 10.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "J1",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                700,
+                400
+              ],
+              [
+                830,
+                400
+              ],
+              [
+                830,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 10.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "dot_radius_px": 15.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2",
+              "SEG-3",
+              "SEG-4"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-16": {
+      "case_id": "V13-DEV-16",
+      "split": "dev",
+      "category": "variable_stroke_thickness",
+      "entry_under_review": "conn.U1.P2->M1.T1",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 6.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                830,
+                400
+              ],
+              [
+                830,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 9.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-17": {
+      "case_id": "V13-DEV-17",
+      "split": "dev",
+      "category": "low_contrast",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-18": {
+      "case_id": "V13-DEV-18",
+      "split": "dev",
+      "category": "low_contrast",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                830,
+                400
+              ],
+              [
+                830,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-19": {
+      "case_id": "V13-DEV-19",
+      "split": "dev",
+      "category": "low_contrast",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "J1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                700,
+                400
+              ],
+              [
+                700,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "U1.P2",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                700,
+                400
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "J1",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                700,
+                400
+              ],
+              [
+                830,
+                400
+              ],
+              [
+                830,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2",
+              "SEG-3",
+              "SEG-4"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-20": {
+      "case_id": "V13-DEV-20",
+      "split": "dev",
+      "category": "low_contrast",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "DEGRADED_BLUR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "DEGRADED_BLUR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": false
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": false
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 3.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 3.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-21": {
+      "case_id": "V13-DEV-21",
+      "split": "dev",
+      "category": "dense_wiring",
+      "entry_under_review": "conn.U1.D1->AUX1.TAP",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              150,
+              440,
+              490
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.D0",
+                "pin_label": "D0",
+                "anchor_xy": [
+                  440,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D1",
+                "pin_label": "D1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D2",
+                "pin_label": "D2",
+                "anchor_xy": [
+                  440,
+                  340
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D3",
+                "pin_label": "D3",
+                "anchor_xy": [
+                  440,
+                  380
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              150,
+              1240,
+              490
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.Q0",
+                "pin_label": "Q0",
+                "anchor_xy": [
+                  960,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q1",
+                "pin_label": "Q1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q2",
+                "pin_label": "Q2",
+                "anchor_xy": [
+                  960,
+                  340
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q3",
+                "pin_label": "Q3",
+                "anchor_xy": [
+                  960,
+                  380
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "AUX1",
+            "component_label": "AUX1 (Tap)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              620,
+              540,
+              820,
+              690
+            ],
+            "terminals": [
+              {
+                "terminal_id": "AUX1.TAP",
+                "pin_label": "TAP",
+                "anchor_xy": [
+                  720,
+                  540
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.D0",
+            "component_id": "U1",
+            "printed_text": "D0",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D1",
+            "component_id": "U1",
+            "printed_text": "D1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D2",
+            "component_id": "U1",
+            "printed_text": "D2",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D3",
+            "component_id": "U1",
+            "printed_text": "D3",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q0",
+            "component_id": "M1",
+            "printed_text": "Q0",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q1",
+            "component_id": "M1",
+            "printed_text": "Q1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q2",
+            "component_id": "M1",
+            "printed_text": "Q2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q3",
+            "component_id": "M1",
+            "printed_text": "Q3",
+            "readable": true
+          },
+          {
+            "node_id": "AUX1.TAP",
+            "component_id": "AUX1",
+            "printed_text": "TAP",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.D0",
+            "end_node_id": "M1.Q0",
+            "polyline_xy": [
+              [
+                440,
+                260
+              ],
+              [
+                960,
+                260
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.D1",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                720,
+                300
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "J1",
+            "end_node_id": "M1.Q1",
+            "polyline_xy": [
+              [
+                720,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "J1",
+            "end_node_id": "AUX1.TAP",
+            "polyline_xy": [
+              [
+                720,
+                300
+              ],
+              [
+                720,
+                540
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-5",
+            "start_node_id": "U1.D2",
+            "end_node_id": "M1.Q2",
+            "polyline_xy": [
+              [
+                440,
+                340
+              ],
+              [
+                960,
+                340
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-6",
+            "start_node_id": "U1.D3",
+            "end_node_id": "M1.Q3",
+            "polyline_xy": [
+              [
+                440,
+                380
+              ],
+              [
+                960,
+                380
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              720,
+              300
+            ],
+            "dot_radius_px": 10.0,
+            "connected_segment_ids": [
+              "SEG-2",
+              "SEG-3",
+              "SEG-4"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              720,
+              340
+            ],
+            "segment_a_id": "SEG-4",
+            "segment_b_id": "SEG-5",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          },
+          {
+            "crossover_id": "X2",
+            "center_xy": [
+              720,
+              380
+            ],
+            "segment_a_id": "SEG-4",
+            "segment_b_id": "SEG-6",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-22": {
+      "case_id": "V13-DEV-22",
+      "split": "dev",
+      "category": "dense_wiring",
+      "entry_under_review": "conn.U1.D3->AUX1.TAP",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              150,
+              440,
+              490
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.D0",
+                "pin_label": "D0",
+                "anchor_xy": [
+                  440,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D1",
+                "pin_label": "D1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D2",
+                "pin_label": "D2",
+                "anchor_xy": [
+                  440,
+                  340
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D3",
+                "pin_label": "D3",
+                "anchor_xy": [
+                  440,
+                  380
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              150,
+              1240,
+              490
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.Q0",
+                "pin_label": "Q0",
+                "anchor_xy": [
+                  960,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q1",
+                "pin_label": "Q1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q2",
+                "pin_label": "Q2",
+                "anchor_xy": [
+                  960,
+                  340
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q3",
+                "pin_label": "Q3",
+                "anchor_xy": [
+                  960,
+                  380
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "AUX1",
+            "component_label": "AUX1 (Tap)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              620,
+              540,
+              820,
+              690
+            ],
+            "terminals": [
+              {
+                "terminal_id": "AUX1.TAP",
+                "pin_label": "TAP",
+                "anchor_xy": [
+                  720,
+                  540
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.D0",
+            "component_id": "U1",
+            "printed_text": "D0",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D1",
+            "component_id": "U1",
+            "printed_text": "D1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D2",
+            "component_id": "U1",
+            "printed_text": "D2",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D3",
+            "component_id": "U1",
+            "printed_text": "D3",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q0",
+            "component_id": "M1",
+            "printed_text": "Q0",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q1",
+            "component_id": "M1",
+            "printed_text": "Q1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q2",
+            "component_id": "M1",
+            "printed_text": "Q2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q3",
+            "component_id": "M1",
+            "printed_text": "Q3",
+            "readable": true
+          },
+          {
+            "node_id": "AUX1.TAP",
+            "component_id": "AUX1",
+            "printed_text": "TAP",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.D0",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                260
+              ],
+              [
+                720,
+                260
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "J1",
+            "end_node_id": "M1.Q0",
+            "polyline_xy": [
+              [
+                720,
+                260
+              ],
+              [
+                960,
+                260
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "J1",
+            "end_node_id": "AUX1.TAP",
+            "polyline_xy": [
+              [
+                720,
+                260
+              ],
+              [
+                720,
+                540
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "U1.D1",
+            "end_node_id": "M1.Q1",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-5",
+            "start_node_id": "U1.D2",
+            "end_node_id": "M1.Q2",
+            "polyline_xy": [
+              [
+                440,
+                340
+              ],
+              [
+                960,
+                340
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-6",
+            "start_node_id": "U1.D3",
+            "end_node_id": "M1.Q3",
+            "polyline_xy": [
+              [
+                440,
+                380
+              ],
+              [
+                960,
+                380
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              720,
+              260
+            ],
+            "dot_radius_px": 10.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2",
+              "SEG-3"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              720,
+              300
+            ],
+            "segment_a_id": "SEG-3",
+            "segment_b_id": "SEG-4",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          },
+          {
+            "crossover_id": "X2",
+            "center_xy": [
+              720,
+              340
+            ],
+            "segment_a_id": "SEG-3",
+            "segment_b_id": "SEG-5",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          },
+          {
+            "crossover_id": "X3",
+            "center_xy": [
+              720,
+              380
+            ],
+            "segment_a_id": "SEG-3",
+            "segment_b_id": "SEG-6",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-23": {
+      "case_id": "V13-DEV-23",
+      "split": "dev",
+      "category": "dense_wiring",
+      "entry_under_review": "conn.U1.D2->AUX2.T1",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              150,
+              440,
+              490
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.D0",
+                "pin_label": "D0",
+                "anchor_xy": [
+                  440,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D1",
+                "pin_label": "D1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D2",
+                "pin_label": "D2",
+                "anchor_xy": [
+                  440,
+                  340
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D3",
+                "pin_label": "D3",
+                "anchor_xy": [
+                  440,
+                  380
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              150,
+              1240,
+              490
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.Q0",
+                "pin_label": "Q0",
+                "anchor_xy": [
+                  960,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q1",
+                "pin_label": "Q1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q2",
+                "pin_label": "Q2",
+                "anchor_xy": [
+                  960,
+                  340
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q3",
+                "pin_label": "Q3",
+                "anchor_xy": [
+                  960,
+                  380
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "AUX1",
+            "component_label": "AUX1 (Tap)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              480,
+              540,
+              660,
+              690
+            ],
+            "terminals": [
+              {
+                "terminal_id": "AUX1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  590,
+                  540
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "AUX2",
+            "component_label": "AUX2 (Tap)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              700,
+              540,
+              900,
+              690
+            ],
+            "terminals": [
+              {
+                "terminal_id": "AUX2.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  760,
+                  540
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.D0",
+            "component_id": "U1",
+            "printed_text": "D0",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D1",
+            "component_id": "U1",
+            "printed_text": "D1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D2",
+            "component_id": "U1",
+            "printed_text": "D2",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D3",
+            "component_id": "U1",
+            "printed_text": "D3",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q0",
+            "component_id": "M1",
+            "printed_text": "Q0",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q1",
+            "component_id": "M1",
+            "printed_text": "Q1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q2",
+            "component_id": "M1",
+            "printed_text": "Q2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q3",
+            "component_id": "M1",
+            "printed_text": "Q3",
+            "readable": true
+          },
+          {
+            "node_id": "AUX1.T1",
+            "component_id": "AUX1",
+            "printed_text": "T1",
+            "readable": true
+          },
+          {
+            "node_id": "AUX2.T1",
+            "component_id": "AUX2",
+            "printed_text": "T1",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.D0",
+            "end_node_id": "M1.Q0",
+            "polyline_xy": [
+              [
+                440,
+                260
+              ],
+              [
+                960,
+                260
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.D1",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                590,
+                300
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "J1",
+            "end_node_id": "M1.Q1",
+            "polyline_xy": [
+              [
+                590,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "J1",
+            "end_node_id": "AUX1.T1",
+            "polyline_xy": [
+              [
+                590,
+                300
+              ],
+              [
+                590,
+                540
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-5",
+            "start_node_id": "U1.D2",
+            "end_node_id": "J2",
+            "polyline_xy": [
+              [
+                440,
+                340
+              ],
+              [
+                760,
+                340
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-6",
+            "start_node_id": "J2",
+            "end_node_id": "M1.Q2",
+            "polyline_xy": [
+              [
+                760,
+                340
+              ],
+              [
+                960,
+                340
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-7",
+            "start_node_id": "J2",
+            "end_node_id": "AUX2.T1",
+            "polyline_xy": [
+              [
+                760,
+                340
+              ],
+              [
+                760,
+                540
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-8",
+            "start_node_id": "U1.D3",
+            "end_node_id": "M1.Q3",
+            "polyline_xy": [
+              [
+                440,
+                380
+              ],
+              [
+                960,
+                380
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              590,
+              300
+            ],
+            "dot_radius_px": 10.0,
+            "connected_segment_ids": [
+              "SEG-2",
+              "SEG-3",
+              "SEG-4"
+            ],
+            "ambiguous": false
+          },
+          {
+            "node_id": "J2",
+            "center_xy": [
+              760,
+              340
+            ],
+            "dot_radius_px": 10.0,
+            "connected_segment_ids": [
+              "SEG-5",
+              "SEG-6",
+              "SEG-7"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              590,
+              340
+            ],
+            "segment_a_id": "SEG-4",
+            "segment_b_id": "SEG-5",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          },
+          {
+            "crossover_id": "X2",
+            "center_xy": [
+              590,
+              380
+            ],
+            "segment_a_id": "SEG-4",
+            "segment_b_id": "SEG-8",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          },
+          {
+            "crossover_id": "X3",
+            "center_xy": [
+              760,
+              380
+            ],
+            "segment_a_id": "SEG-7",
+            "segment_b_id": "SEG-8",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-24": {
+      "case_id": "V13-DEV-24",
+      "split": "dev",
+      "category": "dense_wiring",
+      "entry_under_review": "conn.U1.D0->M1.Q0",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              150,
+              440,
+              490
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.D0",
+                "pin_label": "D0",
+                "anchor_xy": [
+                  440,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D1",
+                "pin_label": "D1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D2",
+                "pin_label": "D2",
+                "anchor_xy": [
+                  440,
+                  340
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U1.D3",
+                "pin_label": "D3",
+                "anchor_xy": [
+                  440,
+                  380
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              150,
+              1240,
+              490
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.Q0",
+                "pin_label": "Q0",
+                "anchor_xy": [
+                  960,
+                  260
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q1",
+                "pin_label": "Q1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q2",
+                "pin_label": "Q2",
+                "anchor_xy": [
+                  960,
+                  340
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M1.Q3",
+                "pin_label": "Q3",
+                "anchor_xy": [
+                  960,
+                  380
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.D0",
+            "component_id": "U1",
+            "printed_text": "D0",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D1",
+            "component_id": "U1",
+            "printed_text": "D1",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D2",
+            "component_id": "U1",
+            "printed_text": "D2",
+            "readable": true
+          },
+          {
+            "node_id": "U1.D3",
+            "component_id": "U1",
+            "printed_text": "D3",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q0",
+            "component_id": "M1",
+            "printed_text": "Q0",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q1",
+            "component_id": "M1",
+            "printed_text": "Q1",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q2",
+            "component_id": "M1",
+            "printed_text": "Q2",
+            "readable": true
+          },
+          {
+            "node_id": "M1.Q3",
+            "component_id": "M1",
+            "printed_text": "Q3",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.D0",
+            "end_node_id": "M1.Q1",
+            "polyline_xy": [
+              [
+                440,
+                260
+              ],
+              [
+                700,
+                260
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.D1",
+            "end_node_id": "M1.Q0",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                580,
+                300
+              ],
+              [
+                580,
+                210
+              ],
+              [
+                840,
+                210
+              ],
+              [
+                840,
+                260
+              ],
+              [
+                960,
+                260
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "U1.D2",
+            "end_node_id": "M1.Q2",
+            "polyline_xy": [
+              [
+                440,
+                340
+              ],
+              [
+                960,
+                340
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "U1.D3",
+            "end_node_id": "M1.Q3",
+            "polyline_xy": [
+              [
+                440,
+                380
+              ],
+              [
+                960,
+                380
+              ]
+            ],
+            "stroke_width_px": 4.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              580,
+              260
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          },
+          {
+            "crossover_id": "X2",
+            "center_xy": [
+              700,
+              300
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-25": {
+      "case_id": "V13-DEV-25",
+      "split": "dev",
+      "category": "multiple_connected_components",
+      "entry_under_review": "conn.U1.OUT->M2.IN",
+      "expected_finding": "CONFIRMED_ERROR",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Source)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              120,
+              160,
+              360,
+              380
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.OUT",
+                "pin_label": "OUT",
+                "anchor_xy": [
+                  360,
+                  270
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "U2",
+            "component_label": "U2 (Aux)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              120,
+              480,
+              360,
+              700
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U2.OUT",
+                "pin_label": "OUT",
+                "anchor_xy": [
+                  360,
+                  590
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Motor)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              160,
+              1240,
+              380
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  960,
+                  270
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M2",
+            "component_label": "M2 (Relay)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              480,
+              1240,
+              700
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M2.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  960,
+                  590
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.OUT",
+            "component_id": "U1",
+            "printed_text": "OUT",
+            "readable": true
+          },
+          {
+            "node_id": "U2.OUT",
+            "component_id": "U2",
+            "printed_text": "OUT",
+            "readable": true
+          },
+          {
+            "node_id": "M1.IN",
+            "component_id": "M1",
+            "printed_text": "IN",
+            "readable": true
+          },
+          {
+            "node_id": "M2.IN",
+            "component_id": "M2",
+            "printed_text": "IN",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.OUT",
+            "end_node_id": "M1.IN",
+            "polyline_xy": [
+              [
+                360,
+                270
+              ],
+              [
+                960,
+                270
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U2.OUT",
+            "end_node_id": "M2.IN",
+            "polyline_xy": [
+              [
+                360,
+                590
+              ],
+              [
+                960,
+                590
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-26": {
+      "case_id": "V13-DEV-26",
+      "split": "dev",
+      "category": "multiple_connected_components",
+      "entry_under_review": "conn.U2.OUT->M2.IN",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Source)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              120,
+              160,
+              360,
+              380
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.OUT",
+                "pin_label": "OUT",
+                "anchor_xy": [
+                  360,
+                  270
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "U2",
+            "component_label": "U2 (Aux)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              120,
+              480,
+              360,
+              700
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U2.OUT",
+                "pin_label": "OUT",
+                "anchor_xy": [
+                  360,
+                  590
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Motor)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              160,
+              1240,
+              380
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  960,
+                  270
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M2",
+            "component_label": "M2 (Relay)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              480,
+              1240,
+              700
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M2.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  960,
+                  590
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.OUT",
+            "component_id": "U1",
+            "printed_text": "OUT",
+            "readable": true
+          },
+          {
+            "node_id": "U2.OUT",
+            "component_id": "U2",
+            "printed_text": "OUT",
+            "readable": true
+          },
+          {
+            "node_id": "M1.IN",
+            "component_id": "M1",
+            "printed_text": "IN",
+            "readable": true
+          },
+          {
+            "node_id": "M2.IN",
+            "component_id": "M2",
+            "printed_text": "IN",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.OUT",
+            "end_node_id": "M1.IN",
+            "polyline_xy": [
+              [
+                360,
+                270
+              ],
+              [
+                960,
+                270
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U2.OUT",
+            "end_node_id": "M2.IN",
+            "polyline_xy": [
+              [
+                360,
+                590
+              ],
+              [
+                960,
+                590
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-27": {
+      "case_id": "V13-DEV-27",
+      "split": "dev",
+      "category": "multiple_connected_components",
+      "entry_under_review": "conn.U1.OUT->M2.IN",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Source)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              120,
+              160,
+              360,
+              380
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.OUT",
+                "pin_label": "OUT",
+                "anchor_xy": [
+                  360,
+                  270
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "U2",
+            "component_label": "U2 (Aux)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              120,
+              480,
+              360,
+              700
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U2.OUT",
+                "pin_label": "OUT",
+                "anchor_xy": [
+                  360,
+                  590
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Motor)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              160,
+              1240,
+              380
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  960,
+                  270
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M2",
+            "component_label": "M2 (Relay)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              480,
+              1240,
+              700
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M2.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  960,
+                  590
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M3",
+            "component_label": "M3 (Fan)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              540,
+              520,
+              760,
+              700
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M3.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  540,
+                  590
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.OUT",
+            "component_id": "U1",
+            "printed_text": "OUT",
+            "readable": true
+          },
+          {
+            "node_id": "U2.OUT",
+            "component_id": "U2",
+            "printed_text": "OUT",
+            "readable": true
+          },
+          {
+            "node_id": "M1.IN",
+            "component_id": "M1",
+            "printed_text": "IN",
+            "readable": true
+          },
+          {
+            "node_id": "M2.IN",
+            "component_id": "M2",
+            "printed_text": "IN",
+            "readable": true
+          },
+          {
+            "node_id": "M3.IN",
+            "component_id": "M3",
+            "printed_text": "IN",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.OUT",
+            "end_node_id": "J1",
+            "polyline_xy": [
+              [
+                360,
+                270
+              ],
+              [
+                660,
+                270
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "J1",
+            "end_node_id": "M1.IN",
+            "polyline_xy": [
+              [
+                660,
+                270
+              ],
+              [
+                960,
+                270
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "J1",
+            "end_node_id": "M2.IN",
+            "polyline_xy": [
+              [
+                660,
+                270
+              ],
+              [
+                660,
+                430
+              ],
+              [
+                860,
+                430
+              ],
+              [
+                860,
+                590
+              ],
+              [
+                960,
+                590
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-4",
+            "start_node_id": "U2.OUT",
+            "end_node_id": "M3.IN",
+            "polyline_xy": [
+              [
+                360,
+                590
+              ],
+              [
+                540,
+                590
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              660,
+              270
+            ],
+            "dot_radius_px": 13.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2",
+              "SEG-3"
+            ],
+            "ambiguous": false
+          }
+        ],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-28": {
+      "case_id": "V13-DEV-28",
+      "split": "dev",
+      "category": "multiple_connected_components",
+      "entry_under_review": "conn.U2.A->M2.B",
+      "expected_finding": "CONFIRMED_CORRECT",
+      "expected_legibility": "CLEAR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLEAR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Source)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              120,
+              160,
+              360,
+              380
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.OUT",
+                "pin_label": "OUT",
+                "anchor_xy": [
+                  360,
+                  270
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "U2",
+            "component_label": "U2 (Aux)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              120,
+              480,
+              360,
+              700
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U2.A",
+                "pin_label": "A",
+                "anchor_xy": [
+                  360,
+                  540
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "U2.B",
+                "pin_label": "B",
+                "anchor_xy": [
+                  360,
+                  650
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Motor)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              160,
+              1240,
+              380
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.IN",
+                "pin_label": "IN",
+                "anchor_xy": [
+                  960,
+                  270
+                ],
+                "readable": true
+              }
+            ]
+          },
+          {
+            "component_id": "M2",
+            "component_label": "M2 (Relay)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              480,
+              1240,
+              700
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M2.A",
+                "pin_label": "A",
+                "anchor_xy": [
+                  960,
+                  540
+                ],
+                "readable": true
+              },
+              {
+                "terminal_id": "M2.B",
+                "pin_label": "B",
+                "anchor_xy": [
+                  960,
+                  650
+                ],
+                "readable": true
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.OUT",
+            "component_id": "U1",
+            "printed_text": "OUT",
+            "readable": true
+          },
+          {
+            "node_id": "U2.A",
+            "component_id": "U2",
+            "printed_text": "A",
+            "readable": true
+          },
+          {
+            "node_id": "U2.B",
+            "component_id": "U2",
+            "printed_text": "B",
+            "readable": true
+          },
+          {
+            "node_id": "M1.IN",
+            "component_id": "M1",
+            "printed_text": "IN",
+            "readable": true
+          },
+          {
+            "node_id": "M2.A",
+            "component_id": "M2",
+            "printed_text": "A",
+            "readable": true
+          },
+          {
+            "node_id": "M2.B",
+            "component_id": "M2",
+            "printed_text": "B",
+            "readable": true
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.OUT",
+            "end_node_id": "M1.IN",
+            "polyline_xy": [
+              [
+                360,
+                270
+              ],
+              [
+                960,
+                270
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U2.A",
+            "end_node_id": "M2.B",
+            "polyline_xy": [
+              [
+                360,
+                540
+              ],
+              [
+                700,
+                540
+              ],
+              [
+                700,
+                650
+              ],
+              [
+                960,
+                650
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-3",
+            "start_node_id": "U2.B",
+            "end_node_id": "M2.A",
+            "polyline_xy": [
+              [
+                360,
+                650
+              ],
+              [
+                560,
+                650
+              ],
+              [
+                560,
+                590
+              ],
+              [
+                840,
+                590
+              ],
+              [
+                840,
+                540
+              ],
+              [
+                960,
+                540
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              700,
+              590
+            ],
+            "segment_a_id": "SEG-2",
+            "segment_b_id": "SEG-3",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-29": {
+      "case_id": "V13-DEV-29",
+      "split": "dev",
+      "category": "ambiguous_intersections",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "VISUALLY_AMBIGUOUS",
+      "expected_legibility": "AMBIGUOUS_OVERPRINT",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "AMBIGUOUS_OVERPRINT"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": false
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": false
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 6.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                840,
+                400
+              ],
+              [
+                840,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 6.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [
+          {
+            "node_id": "J1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "dot_radius_px": 5.0,
+            "connected_segment_ids": [
+              "SEG-1",
+              "SEG-2"
+            ],
+            "ambiguous": true
+          }
+        ],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-30": {
+      "case_id": "V13-DEV-30",
+      "split": "dev",
+      "category": "ambiguous_intersections",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "DEGRADED_BLUR",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "DEGRADED_BLUR"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": false
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": false
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                840,
+                400
+              ],
+              [
+                840,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": false
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-31": {
+      "case_id": "V13-DEV-31",
+      "split": "dev",
+      "category": "ambiguous_intersections",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "CLIPPED_OR_OCCLUDED",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLIPPED_OR_OCCLUDED"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": false
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": false
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [],
+        "source_destination_relationships": []
+      }
+    },
+    "V13-DEV-32": {
+      "case_id": "V13-DEV-32",
+      "split": "dev",
+      "category": "ambiguous_intersections",
+      "entry_under_review": "conn.U1.P1->M1.T1",
+      "expected_finding": "INSUFFICIENT_EVIDENCE",
+      "expected_legibility": "CLIPPED_OR_OCCLUDED",
+      "topology": {
+        "topology_version": "method-b-topology-v1.2",
+        "image_metadata": {
+          "width": 1400,
+          "height": 860,
+          "legibility_status": "CLIPPED_OR_OCCLUDED"
+        },
+        "components_and_terminals": [
+          {
+            "component_id": "U1",
+            "component_label": "U1 (Driver)",
+            "kind": "IC",
+            "bbox_xyxy": [
+              160,
+              190,
+              440,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "U1.P1",
+                "pin_label": "P1",
+                "anchor_xy": [
+                  440,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "U1.P2",
+                "pin_label": "P2",
+                "anchor_xy": [
+                  440,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          },
+          {
+            "component_id": "M1",
+            "component_label": "M1 (Load)",
+            "kind": "MOTOR",
+            "bbox_xyxy": [
+              960,
+              190,
+              1240,
+              610
+            ],
+            "terminals": [
+              {
+                "terminal_id": "M1.T1",
+                "pin_label": "T1",
+                "anchor_xy": [
+                  960,
+                  300
+                ],
+                "readable": false
+              },
+              {
+                "terminal_id": "M1.T2",
+                "pin_label": "T2",
+                "anchor_xy": [
+                  960,
+                  500
+                ],
+                "readable": false
+              }
+            ]
+          }
+        ],
+        "pin_labels": [
+          {
+            "node_id": "U1.P1",
+            "component_id": "U1",
+            "printed_text": "P1",
+            "readable": false
+          },
+          {
+            "node_id": "U1.P2",
+            "component_id": "U1",
+            "printed_text": "P2",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T1",
+            "component_id": "M1",
+            "printed_text": "T1",
+            "readable": false
+          },
+          {
+            "node_id": "M1.T2",
+            "component_id": "M1",
+            "printed_text": "T2",
+            "readable": false
+          }
+        ],
+        "wire_segments": [
+          {
+            "segment_id": "SEG-1",
+            "start_node_id": "U1.P1",
+            "end_node_id": "M1.T2",
+            "polyline_xy": [
+              [
+                440,
+                300
+              ],
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                500
+              ],
+              [
+                960,
+                500
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          },
+          {
+            "segment_id": "SEG-2",
+            "start_node_id": "U1.P2",
+            "end_node_id": "M1.T1",
+            "polyline_xy": [
+              [
+                440,
+                500
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                840,
+                400
+              ],
+              [
+                840,
+                300
+              ],
+              [
+                960,
+                300
+              ]
+            ],
+            "stroke_width_px": 5.0,
+            "continuous": true
+          }
+        ],
+        "junction_nodes": [],
+        "crossovers": [
+          {
+            "crossover_id": "X1",
+            "center_xy": [
+              700,
+              400
+            ],
+            "segment_a_id": "SEG-1",
+            "segment_b_id": "SEG-2",
+            "junction_dot_present": false,
+            "electrically_connected": false,
+            "ambiguous": true
+          }
+        ],
+        "source_destination_relationships": []
+      }
+    }
+  }
+}

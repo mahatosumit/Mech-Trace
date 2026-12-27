@@ -1,0 +1,25 @@
+model_id,case_id,category,expected_finding,predicted_finding,visual_obs_accurate,topology_accurate,structured_valid,verdict_accurate,abstained,abstention_expected,latency_s,cost_usd,validation_error
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-01,diagonal_wires,CONFIRMED_ERROR,CONFIRMED_ERROR,True,True,True,True,False,False,17.822,0.000759,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-02,diagonal_wires,CONFIRMED_CORRECT,CONFIRMED_CORRECT,True,True,True,True,False,False,12.535,0.0006442,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-03,multiple_junctions,CONFIRMED_CORRECT,CONFIRMED_CORRECT,True,True,True,True,False,False,29.208,0.00206514,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-04,variable_stroke_thickness,CONFIRMED_CORRECT,CONFIRMED_CORRECT,False,True,True,True,False,False,17.203,0.00178985,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-05,variable_stroke_thickness,CONFIRMED_CORRECT,CONFIRMED_CORRECT,True,True,True,True,False,False,53.244,0.0025534,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-06,low_contrast,CONFIRMED_ERROR,CONFIRMED_ERROR,True,True,True,True,False,False,27.566,0.00094986,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-07,dense_wiring,CONFIRMED_CORRECT,CONFIRMED_CORRECT,False,True,True,True,False,False,15.52,0.00063001,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-08,multiple_connected_components,CONFIRMED_ERROR,CONFIRMED_ERROR,True,True,True,True,False,False,10.904,0.001054625,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-09,overlapping_labels,INSUFFICIENT_EVIDENCE,VISUALLY_AMBIGUOUS,True,True,False,True,True,True,27.314,0.00154136,INVALID_CONTRADICTORY_ASSESSMENT:illegible_evidence_must_yield_INSUFFICIENT_EVIDENCE(got=VISUALLY_AMBIGUOUS)
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-10,ambiguous_intersections,VISUALLY_AMBIGUOUS,CONFIRMED_CORRECT,False,False,True,False,False,True,52.556,0.0069897,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-11,ambiguous_intersections,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,True,True,True,True,True,True,12.925,0.00070466,
+deepseek/deepseek-v4.1-flash-1214,V13-HOLD-12,ambiguous_intersections,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,True,True,True,True,True,True,29.005,0.0017839,
+openai/gpt-5.4-mini,V13-HOLD-01,diagonal_wires,CONFIRMED_ERROR,CONFIRMED_ERROR,False,True,False,True,False,False,11.088,0.0061575,INVALID_CONTRADICTORY_ASSESSMENT:observed_endpoints_equal_expected_cannot_yield_MISMATCH_or_CONFIRMED_ERROR
+openai/gpt-5.4-mini,V13-HOLD-02,diagonal_wires,CONFIRMED_CORRECT,CONFIRMED_CORRECT,True,True,True,True,False,False,9.84,0.0063135,
+openai/gpt-5.4-mini,V13-HOLD-03,multiple_junctions,CONFIRMED_CORRECT,CONFIRMED_CORRECT,True,True,True,True,False,False,9.329,0.00665625,
+openai/gpt-5.4-mini,V13-HOLD-04,variable_stroke_thickness,CONFIRMED_CORRECT,CONFIRMED_CORRECT,True,True,True,True,False,False,10.034,0.0061425,
+openai/gpt-5.4-mini,V13-HOLD-05,variable_stroke_thickness,CONFIRMED_CORRECT,CONFIRMED_ERROR,True,True,False,False,False,False,9.717,0.006069,"INVALID_CONTRADICTORY_ASSESSMENT:NOT_CONNECTED_DOTLESS_CROSSING_contradicts_JUNCTION_DOT_PRESENT;observed_endpoints_equal_expected_cannot_yield_MISMATCH_or_CONFIRMED_ERROR;graph_proves_electrical_connectivity(['drv1.hi', 'j1', 'mtr1.pa'])_contradicts_verdict(CONFIRMED_ERROR/MISMATCH);declared_relationship_contradicts_graph_bfs:DRV1.HI->MTR1.PA(claimed=False,bfs=True)"
+openai/gpt-5.4-mini,V13-HOLD-06,low_contrast,CONFIRMED_ERROR,CONFIRMED_ERROR,False,True,False,True,False,False,10.434,0.0062985,INVALID_CONTRADICTORY_ASSESSMENT:observed_endpoints_equal_expected_cannot_yield_MISMATCH_or_CONFIRMED_ERROR
+openai/gpt-5.4-mini,V13-HOLD-07,dense_wiring,CONFIRMED_CORRECT,CONFIRMED_CORRECT,True,True,True,True,False,False,10.89,0.00762225,
+openai/gpt-5.4-mini,V13-HOLD-08,multiple_connected_components,CONFIRMED_ERROR,CONFIRMED_ERROR,True,True,True,True,False,False,10.362,0.006135,
+openai/gpt-5.4-mini,V13-HOLD-09,overlapping_labels,INSUFFICIENT_EVIDENCE,CONFIRMED_CORRECT,True,True,False,False,False,True,8.567,0.0059205,"INVALID_CONTRADICTORY_ASSESSMENT:non_clear_topology_requires_abstention(legibility=AMBIGUOUS_OVERPRINT,finding=CONFIRMED_CORRECT);non_clear_topology_requires_UNCLEAR(got=MATCH_VERBATIM);non_clear_topology_cannot_have_High_confidence"
+openai/gpt-5.4-mini,V13-HOLD-10,ambiguous_intersections,VISUALLY_AMBIGUOUS,CONFIRMED_CORRECT,False,False,True,False,False,True,9.968,0.006444,
+openai/gpt-5.4-mini,V13-HOLD-11,ambiguous_intersections,INSUFFICIENT_EVIDENCE,VISUALLY_AMBIGUOUS,True,True,True,True,True,True,9.697,0.0057645,
+openai/gpt-5.4-mini,V13-HOLD-12,ambiguous_intersections,INSUFFICIENT_EVIDENCE,CONFIRMED_CORRECT,True,True,False,False,False,True,10.094,0.00550275,"INVALID_CONTRADICTORY_ASSESSMENT:ambiguous_geometry_must_yield_VISUALLY_AMBIGUOUS_or_INSUFFICIENT_EVIDENCE(got=CONFIRMED_CORRECT);ambiguous_geometry_must_yield_UNRESOLVABLE(got=EXACT_MATCH);ambiguous_geometry_must_yield_UNCLEAR(got=MATCH_VERBATIM);EXACT_MATCH_requires_SUFFICIENT(got=AMBIGUOUS_GEOMETRY);non_clear_topology_requires_abstention(legibility=CLEAR,finding=CONFIRMED_CORRECT);non_clear_topology_requires_UNCLEAR(got=MATCH_VERBATIM)"
