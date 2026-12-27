@@ -3,7 +3,7 @@
 **Authors:** Sumit Kumar Mahato (`https://orcid.org/0009-0001-5445-9568`)  
 **Affiliations (for identification only):** Department of Mechatronics Engineering, KPR Institute of Engineering and Technology, Coimbatore, Tamil Nadu 641407, India  
 **Corresponding Author:** Sumit Kumar Mahato (`sumitmahato0913@gmail.com`)  
-**Independent Development Declaration:** *The author declares that this work was independently developed without institutional funding, supervision, ownership, participation, or endorsement. The author believes no institutional permission is required; formal institutional IP policy verification remains pending.*
+**Independent Development Declaration:** *The author declares that this work was developed solely at home without any institutional involvement, facilities, funding, supervision, ownership, or endorsement. Academic affiliation is listed strictly for author identification.*
 
 ## Abstract
 
