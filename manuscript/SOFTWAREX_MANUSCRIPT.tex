@@ -1,0 +1,211 @@
+\documentclass[preprint,12pt]{elsarticle}
+
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{lineno}
+
+\journal{SoftwareX}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{MECH-TRACE Method B v1.3: Pure computer-vision schematic topology extraction, leak-free auditing, and fail-closed semantic validation}
+
+\author[inst1]{Sumit Kumar Mahato\corref{cor1}\fnref{indep}}
+\ead{sumitmahato0913@gmail.com}
+\cortext[cor1]{Corresponding author. ORCID: \url{https://orcid.org/0009-0001-5445-9568}.}
+\fntext[indep]{Author declaration: Academic affiliation is provided for identification only; this work was prepared independently without institutional funding, supervision, ownership, participation, or endorsement. The author believes no institutional permission is required; formal institutional IP policy verification remains pending.}
+
+\affiliation[inst1]{organization={Department of Mechatronics Engineering, KPR Institute of Engineering and Technology},
+            city={Coimbatore},
+            postcode={641407},
+            state={Tamil Nadu},
+            country={India}}
+
+\begin{abstract}
+\texttt{mech-trace-method-b} (v1.3.0) is an open-source Python software package designed to verify electrical schematic wiring claims without conflating printed pixels with learned circuit priors. MECH-TRACE Method B v1.3 decouples four verification stages: deterministic computer-vision (CV) topology extraction, undirected Breadth-First Search (BFS) graph validation, blinded single-shot vision-language model (VLM) isolation, and four-way semantic consistency gating. Tested offline on 32 synthetic Development schematics (127 terminals; 314 unordered clear terminal pairs) and 12 disjoint Holdout schematics (37 terminals; 78 clear pairs), the pure-CV extractor achieves 1.0000 pairwise connectivity (314/314 Dev, 78/78 Holdout; zero false positives or false negatives), 0.9960 Dev and 0.9863 Holdout endpoint F1, 1.0000 junction precision (0.8824 Dev and 0.8000 Holdout recall), and 100\% (8/8 Dev, 4/4 Holdout) non-clear abstention detection. In blinded Holdout VLM testing (n = 12 per model), DeepSeek v4.1 Flash achieved 0.9167 verdict accuracy versus 0.6667 for GPT-5.4-mini, while both passed semantic checks with wrong verdicts on borderline dot V13-HOLD-10. All evidence is synthetic-only; 0/115 real A1 cases and 0/10 human review templates have been processed.
+\end{abstract}
+
+\begin{keyword}
+electrical schematics \sep topology graph extraction \sep computer vision \sep semantic consistency validation \sep selective abstention \sep leakage audit
+\end{keyword}
+
+\end{frontmatter}
+
+\linenumbers
+
+\section*{Metadata}
+\begin{table}[!h]
+\centering
+\caption{Code metadata (complete C2, C3, and C8 after authorized public GitHub push and Zenodo archival deposit).}
+\begin{tabular}{p{0.08\textwidth}p{0.34\textwidth}p{0.50\textwidth}}
+\toprule
+Nr. & Code metadata description & Current Value \\
+\midrule
+C1 & Current code version & v1.3.0 \\
+C2 & Permanent link to code/repository used for this code version & {[}PENDING OWNER ACTION: public GitHub repository URL; currently private at https://github.com/mahatosumit/Mech-Trace{]} \\
+C3 & Permanent link to Reproducible Capsule & {[}PENDING OWNER ACTION: Zenodo DOI URL after deposit{]} \\
+C4 & Legal code license & MIT License (docs/synthetic data under CC BY 4.0) \\
+C5 & Code versioning system used & Git \\
+C6 & Software code languages, tools and services used & Python 3.12 (OpenCV, NumPy, Pillow; optional Matplotlib, python-docx, ReportLab, pytest, @opencode/cli v2.6.7 + OpenRouter) \\
+C7 & Compilation requirements, operating environments and dependencies & Python >= 3.10; CPU-only (Windows, Linux, macOS); numpy >= 2.5.4, opencv-python >= 5.0.0.93, pillow >= 13.0.0 \\
+C8 & Link to developer documentation/manual & {[}PENDING OWNER ACTION: public repo link to docs/ARCHITECTURE.md and README.md{]} \\
+C9 & Support email for questions & sumitmahato0913@gmail.com \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Motivation and significance}
+Verifying electrical schematic claims demands literal character reading alongside copper trace continuity, filled junction dot discrimination, and multi-branch traversal. Prior netlist digitization systems \cite{bayer2024modular,bhandari2024masala,aldowaish2026sina} measure aggregate netlist accuracy rather than testing whether a vision-language model (VLM) maintains semantic alignment across pixel observations, connectivity graphs, and error rulings. Early MECH-TRACE pilots exposed consistency contradictions, failure to invoke selective abstention \cite{geifman2017selective} on degraded crops, and four subtle evaluation leakage channels (schema example priming, PNG text rule banners, fault-disclosing filenames, and allowlisted edit descriptions). \texttt{mech-trace-method-b} (v1.3.0) packages pure-CV extraction, deterministic graph verification, leak-free synthetic CAD generation, and four-way consistency validation into an installable offline Python research library.
+
+\section{Software description}
+\subsection{Software architecture}
+The package organizes four isolated stages inside \texttt{src/mech\_trace\_method\_b/} (Figure~\ref{fig:arch}):
+\begin{enumerate}
+  \item Deterministic CV extraction (\texttt{independent\_topology\_extractor.py}, \texttt{pixel\_topology\_extractor.py}) outputting \texttt{ElectricalTopology} graphs with zero LLM or reference access.
+  \item Schema validation and undirected BFS reachability (\texttt{topology\_schema.py}) using Python's standard-library \texttt{collections.deque}, enforcing crossover invariants (\texttt{junction\_dot\_present == False} and \texttt{electrically\_connected == False}).
+  \item Four-way semantic gating (\texttt{semantic\_validator\_v1\_2.py}, \texttt{method\_b\_schemas.py}) flagging contradictions without modifying raw predictions.
+  \item Dataset generation, benchmarking, chart generation, CLI entry points, and opt-in VLM wrappers (\texttt{generate\_v1\_3\_dataset.py}, \texttt{benchmark\_topology\_extractor.py}, \texttt{reporting.py}, \texttt{cli.py}, \texttt{optional\_vlm\_eval.py}).
+\end{enumerate}
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=0.95\textwidth]{fig1_system_architecture.png}
+\caption{Four-layer architecture of MECH-TRACE Method B v1.3.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Software functionalities}
+The CV extractor estimates outer 10 px canvas background color, flags foreground differences above 18 channel units with area-gated occlusion masks, filters uniform-border component boxes, computes Zhang-Suen 1-pixel skeletons \cite{zhang1984fast} with 9x9 perimeter transitions \cite{rutovitz1966pattern}, and probes angular bisectors via Euclidean distance transforms \cite{borgefors1986distance,bradski2000opencv} plus Laplacian/Sobel clarity gates.
+
+\subsection{Sample code snippets}
+\begin{verbatim}
+from pathlib import Path
+from mech_trace_method_b import extract_independent_topology, find_electrical_path
+
+res = extract_independent_topology(Path("data/synthetic/dev/assets_opaque/V13-DEV-01_full.png"))
+connected, path = find_electrical_path(res["topology"], "U1.P1", "M1.T2")
+\end{verbatim}
+CLI commands run strictly offline (`mech-trace extract`, `mech-trace benchmark`, and optional `mech-trace figures`).
+
+\section{Illustrative examples}
+Across 32 Development (`V13-DEV-01..32`, 314 unordered clear pairs) and 12 disjoint Holdout (`V13-HOLD-01..12`, 78 clear pairs) synthetic diagrams spanning eight adversarial stress categories (Figure~\ref{fig:tax}, Table~\ref{tab:corpus}), `mech-trace benchmark` reproduces exact frozen metrics (`BENCHMARK_EXACT_MATCH=True`, Figure~\ref{fig:cv}, Table~\ref{tab:cv}). Table~\ref{tab:vlm} and Figure~\ref{fig:vlm} summarize frozen blinded Holdout VLM evaluations ($n=12$ per model), where both models passed validation with wrong verdicts on borderline $r=5$ dot `V13-HOLD-10`.
+
+\begin{table}[!h]
+\centering
+\caption{Synthetic schematic corpus composition across the 32 Development and 12 Holdout cases.}
+\label{tab:corpus}
+\footnotesize
+\begin{tabular}{lrrl}
+\toprule
+Category & Dev (Clear / Non) & Holdout (Clear / Non) & Geometry stressed \\
+\midrule
+diagonal\_wires & 4 (4 / 0) & 2 (2 / 0) & 45-degree dotted/dotless crossings \\
+multiple\_junctions & 4 (4 / 0) & 1 (1 / 0) & Sequential T-junctions, 4-way X-dots \\
+overlapping\_labels & 4 (1 / 3) & 1 (0 / 1) & Hatched pins, wire over text \\
+variable\_stroke\_thickness & 4 (4 / 0) & 2 (2 / 0) & Mixed 2x14 px, 3x13 px, 3+11 px \\
+low\_contrast & 4 (3 / 1) & 1 (1 / 0) & Slate traces on off-white; faint blur \\
+dense\_wiring & 4 (4 / 0) & 1 (1 / 0) & 4-lane buses, multi-crossover jumpers \\
+multiple\_connected\_components & 4 (4 / 0) & 1 (1 / 0) & 4--5 enclosures, 2--3 disjoint nets \\
+ambiguous\_intersections & 4 (0 / 4) & 3 (0 / 3) & Undersized r=5 dot, blur, occlusion \\
+\midrule
+Total & 32 (24 / 8) & 12 (8 / 4) & 314 Dev and 78 Holdout clear pairs \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!h]
+\centering
+\caption{Deterministic CV topology extraction performance (v1.2 baseline vs. v1.3 extractor) against CAD reference graphs.}
+\label{tab:cv}
+\footnotesize
+\begin{tabular}{lrrrr}
+\toprule
+Metric (Unit of Analysis) & v1.2 Dev (32) & v1.3 Dev (32) & v1.2 Holdout (12) & v1.3 Holdout (12) \\
+\midrule
+Junction precision & 1.0000 (16/16) & 1.0000 (15/15) & 1.0000 (4/4) & 1.0000 (4/4) \\
+Junction recall & 0.9412 (16/17) & 0.8824 (15/17) & 0.8000 (4/5) & 0.8000 (4/5) \\
+Endpoint F1 & N/A (JSON 0.0) & 0.9960 & N/A (JSON 0.0) & 0.9863 \\
+Wire-segment accuracy & N/A (JSON 0.0) & 0.9556 (86/90) & N/A (JSON 0.0) & 0.9231 (24/26) \\
+Graph pair connectivity & N/A (JSON 0.0) & 1.0000 (314/314) & N/A (JSON 0.0) & 1.0000 (78/78) \\
+FP / FN pairs & N/A & 0 / 0 & N/A & 0 / 0 \\
+Non-clear abstention & 0.5000 (4/8) & 1.0000 (8/8) & 0.5000 (2/4) & 1.0000 (4/4) \\
+Legibility gate & 0.8750 (28/32) & 0.9688 (31/32) & 0.8333 (10/12) & 1.0000 (12/12) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!h]
+\centering
+\caption{Differential VLM comparison on identical blinded Holdout inputs (n = 12 runs per model).}
+\label{tab:vlm}
+\footnotesize
+\begin{tabular}{lrrl}
+\toprule
+Evaluation Axis & deepseek-v4.1-flash & gpt-5.4-mini & Notes \\
+\midrule
+1. Visual obs. (strict) & 0.7500 (9/12) & 0.7500 (9/12) & DeepSeek read 11/12 routes \\
+2. Topology BFS & 0.9167 (11/12) & 0.9167 (11/12) & Both missed HOLD-10 dot \\
+3. Validator validity & 0.9167 (11/12) & 0.5833 (7/12) & 5 GPT-5.4-mini conflicts blocked \\
+4. Final verdict & 0.9167 (11/12) & 0.6667 (8/12) & DeepSeek 8/8 clear + 3/4 non-clear \\
+5a. Non-clear abstention & 0.7500 (3/4) & 0.2500 (1/4) & GPT missed HOLD-09, 10, 12 \\
+5b. Clear false abstention & 0.0000 (0/8) & 0.0000 (0/8) & Zero false abstentions \\
+6a. Mean latency & 25.484 s & 10.002 s & GPT-5.4-mini 2.55x faster \\
+6b. Total API cost & \$0.021466 & \$0.075026 & DeepSeek 3.50x cheaper \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=0.95\textwidth]{fig2_adversarial_taxonomy.png}
+\caption{Representative Holdout fixtures across eight adversarial stress categories.}
+\label{fig:tax}
+\end{figure}
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=0.95\textwidth]{fig3_cv_benchmark_comparison.png}
+\caption{CV topology extraction performance on Development (n=32) and Holdout (n=12) splits.}
+\label{fig:cv}
+\end{figure}
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=0.95\textwidth]{fig4_model_differential_6axis.png}
+\caption{Six-axis blinded Holdout comparison of DeepSeek v4.1 Flash vs. GPT-5.4-mini (n=12).}
+\label{fig:vlm}
+\end{figure}
+
+\section{Impact}
+\texttt{mech-trace-method-b} enables reproducible CPU-only verification of circuit topology extractors (`13/13` passing tests in minimal Python 3.12 wheel environments without plotting or API packages). Limitations are explicit: all 44 schematics are synthetic vector PNGs (`0/115` real A1 cases and `0/10` human owner reviews processed), degree-2 corner dots (`DEV-05 J2`, `DEV-06 J3`, `HOLD-03 J2`) and floating pads (`DEV-05 L2.GND`, `HOLD-03 PWR1.RET`) are skipped, and Windows font paths fallback to bitmap fonts off-Windows.
+
+\section{Conclusions}
+Method B v1.3.0 provides a verified dual-licensed (`MIT` code / `CC BY 4.0` docs and synthetic assets) baseline separating perceptual circuit topology extraction from semantic consistency validation within synthetic evaluation bounds.
+
+\section*{CRediT authorship contribution statement}
+Sumit Kumar Mahato: Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Visualization, Writing -- original draft, Writing -- review and editing.
+
+\section*{Declaration of competing interests}
+None. The author declares that he has no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Funding}
+This research received no specific grant or external funding from public, commercial, or not-for-profit sectors.
+
+\section*{Ethics statement}
+This study evaluates synthetically generated electrical schematic diagrams (44 fixtures: 32 Development and 12 Holdout). Zero formal adjudications of real project A1 cases (0/115) and zero formal owner-review ground-truth CSV rows (0/10) were recorded or populated under Method B v1.3. No formal ethics committee exemption is claimed or represented.
+
+\section*{Software and data availability}
+Software code (\texttt{src/}, \texttt{tests/}, \texttt{examples/}) is released under the MIT License (\texttt{LICENSE}). Documentation, synthetic fixtures, raw JSON logs, and figures are released under CC BY 4.0 (\texttt{LICENSE-DOCS}). {[}PENDING: public GitHub repository URL and Zenodo archival DOI after owner-authorized public release.{]}
+
+\section*{Acknowledgements}
+None.
+
+\bibliographystyle{elsarticle-num}
+\bibliography{REFERENCES}
+
+\end{document}
