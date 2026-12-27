@@ -24,15 +24,16 @@
       "@type": "Person",
       "givenName": "Sumit Kumar",
       "familyName": "Mahato",
-      "email": "[AUTHOR TO COMPLETE]",
+      "email": "sumitmahato0913@gmail.com",
       "affiliation": {
         "@type": "Organization",
-        "name": "[AUTHOR TO COMPLETE]"
-      }
+        "name": "Department of Mechatronics Engineering, KPR Institute of Engineering and Technology, Coimbatore, Tamil Nadu 641407, India (identification only; no institutional funding, supervision, ownership, or endorsement)"
+      },
+      "@id": "https://orcid.org/0009-0001-5445-9568"
     }
   ],
-  "codeRepository": "[AUTHOR TO COMPLETE: public GitHub repository URL]",
-  "identifier": "[AUTHOR TO COMPLETE: Zenodo archival DOI once minted]",
+  "codeRepository": "[PENDING: public GitHub repository URL after authorized public release]",
+  "identifier": "[PENDING: Zenodo archival DOI after deposit]",
   "keywords": [
     "electrical schematic verification",
     "topology graph extraction",

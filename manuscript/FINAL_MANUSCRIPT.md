@@ -1,8 +1,9 @@
 # Separating visual perception from graph consistency: independent topology extraction, leak-free auditing, and fail-closed validation in MECH-TRACE (Method B v1.3)
 
-**Authors:** Sumit Kumar Mahato (`ORCID: [AUTHOR TO COMPLETE]`)  
-**Affiliations:** `[AUTHOR TO COMPLETE]`  
-**Corresponding Author:** Sumit Kumar Mahato (`[AUTHOR TO COMPLETE: Email, Address]`)
+**Authors:** Sumit Kumar Mahato (`https://orcid.org/0009-0001-5445-9568`)  
+**Affiliations (for identification only):** Department of Mechatronics Engineering, KPR Institute of Engineering and Technology, Coimbatore, Tamil Nadu 641407, India  
+**Corresponding Author:** Sumit Kumar Mahato (`sumitmahato0913@gmail.com`)  
+**Independent Development Declaration:** *The author declares that this work was independently developed without institutional funding, supervision, ownership, participation, or endorsement.*
 
 ## Abstract
 
@@ -166,13 +167,13 @@ MECH-TRACE Method B v1.3 separates deterministic computer-vision extraction, BFS
 
 ## Declarations
 
-- **Author Contributions (CRediT):** `[AUTHOR TO COMPLETE]`
-- **Funding Statement:** `[AUTHOR TO COMPLETE]`
-- **Conflict of Interest Statement:** `[AUTHOR TO COMPLETE]`
-- **Ethics Statement:** `[AUTHOR TO COMPLETE (Note: zero real A1 cases processed; 0/10 human review sheet unpopulated)]`
-- **Data Availability Statement:** Synthetic datasets (`32` Dev and `12` Holdout PNGs), benchmark JSONs, and raw VLM outputs are packaged under `data/synthetic/` and `results/` (`CC BY 4.0`, see `LICENSE-DOCS`). `[AUTHOR TO COMPLETE: public archival DOI / repository URL]`
-- **Code Availability Statement:** Source modules (`src/mech_trace_method_b/`) are packaged under the `MIT` License (`LICENSE`); public Git repository URL remains `[AUTHOR TO COMPLETE]`.
-- **Acknowledgements:** `[AUTHOR TO COMPLETE]`
+- **Author Contributions (CRediT):** `[PENDING OWNER APPROVAL]`
+- **Funding Statement:** `[PENDING OWNER APPROVAL -- author declared independent development without institutional funding]`
+- **Conflict of Interest Statement:** `[PENDING OWNER APPROVAL]`
+- **Ethics Statement:** `[PENDING OWNER APPROVAL -- synthetic-only benchmark; 0/115 real A1 cases processed and 0/10 human owner ground-truth rows populated]`
+- **Data Availability Statement:** Synthetic datasets (`32` Dev and `12` Holdout PNGs), benchmark JSONs, and raw VLM outputs are packaged under `data/synthetic/` and `results/` (`CC BY 4.0`, see `LICENSE-DOCS`). `[PENDING: public GitHub repository URL and Zenodo archival DOI after authorized release]`
+- **Code Availability Statement:** Source modules (`src/mech_trace_method_b/`) are packaged under the `MIT` License (`LICENSE`). `[PENDING: public GitHub repository URL after authorized release]`
+- **Acknowledgements:** `[PENDING OWNER APPROVAL]`
 
 ## References
 
